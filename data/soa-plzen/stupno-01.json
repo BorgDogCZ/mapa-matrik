@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-01",
+ "signature": "Stupno 01",
+ "parish": "Stupno",
+ "records": {
+  "N": "1773–1827",
+  "O": "1773–1788",
+  "Z": "1773–1788"
+ },
+ "places": [
+  "Horní Stupno",
+  "Dolní Stupno",
+  "Sklená Huť",
+  "Bezděkov",
+  "Březina",
+  "Kříše",
+  "Vranovice",
+  "Darová",
+  "Všenice",
+  "Střapole",
+  "Vranov"
+ ],
+ "place_codes": {
+  "Sklená Huť": 136361,
+  "Bezděkov": 136344,
+  "Březina": 14061,
+  "Kříše": 13536,
+  "Vranovice": 13579,
+  "Darová": 13528,
+  "Všenice": 16373,
+  "Střapole": 16365
+ },
+ "order": "by_village",
+ "scans": 209,
+ "language": "latina",
+ "district": "Rokycany",
+ "points": [
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1773,
+   "page": "62",
+   "place": "Bezděkov",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1774,
+   "page": "86",
+   "place": "Březina",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-17"
+  }
+ ]
+}
