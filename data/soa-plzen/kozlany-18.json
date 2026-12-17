@@ -44,6 +44,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-11-27"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-17"
   }
  ],
  "points": [
@@ -290,6 +294,14 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 128,
+   "type": "Z",
+   "year": 1876,
+   "months": "I–IV",
+   "place": "Kožlany",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 132,
    "type": "Z",
    "year": 1876,
@@ -350,6 +362,13 @@
    "type": "Z",
    "year": 1883,
    "page": "322–323",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1883,
+   "place": "Kožlany",
    "by": "ondrnovy"
   },
   {

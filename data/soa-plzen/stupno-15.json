@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-15",
+ "signature": "Stupno 15",
+ "parish": "Stupno",
+ "records": {
+  "iZ": "1773–1854"
+ },
+ "order": "mixed",
+ "scans": 71,
+ "language": "latina, čeština",
+ "district": "Rokycany",
+ "points": [
+  {
+   "scan": 44,
+   "type": "iZ",
+   "letters": "L",
+   "note": "do 1845 po křestních jménech, neúplný",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-17"
+  }
+ ]
+}
