@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stupno-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/stupno-07",
+ "signature": "Stupno 07",
+ "parish": "Stupno",
+ "records": {
+  "O": "1789–1830"
+ },
+ "places": [
+  "Horní Stupno",
+  "Všenice",
+  "Bezděkov",
+  "Střapole",
+  "Dolní Stupno",
+  "Darová",
+  "Kříše",
+  "Vranovice",
+  "Sklená Huť",
+  "Vranov",
+  "Březina"
+ ],
+ "place_codes": {
+  "Všenice": 16373,
+  "Bezděkov": 136344,
+  "Střapole": 16365,
+  "Darová": 13528,
+  "Kříše": 13536,
+  "Vranovice": 13579,
+  "Sklená Huť": 136361,
+  "Březina": 14061
+ },
+ "order": "by_village",
+ "scans": 124,
+ "language": "němčina, čeština",
+ "district": "Rokycany",
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1792,
+   "year_to": 1796,
+   "page": "51",
+   "place": "Bezděkov",
+   "note": "začátek oddílu Bezděkov (pravá strana)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1792,
+   "year_to": 1794,
+   "page": "181",
+   "place": "Březina",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1810,
+   "page": "185",
+   "place": "Březina",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-17"
+  }
+ ]
+}
