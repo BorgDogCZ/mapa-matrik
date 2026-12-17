@@ -50,6 +50,22 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 92,
+   "type": "N",
+   "year": 1764,
+   "months": "VII",
+   "page": "172–173",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1767,
+   "months": "I–II",
+   "page": "240–241",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 181,
    "type": "N",
    "year": 1770,
@@ -93,6 +109,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-17"
   }
  ]
 }
