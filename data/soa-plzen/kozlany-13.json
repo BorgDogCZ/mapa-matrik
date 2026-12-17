@@ -43,6 +43,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-17"
   }
  ],
  "points": [
@@ -181,10 +185,53 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 58,
+   "type": "Z",
+   "year": 1799,
+   "months": "IV–V",
+   "place": "Kožlany",
+   "note": "pokračování Kožlan po III 1799 (str. 81 a dál)",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1799,
+   "year_to": 1800,
+   "place": "Kožlany",
+   "note": "VI 1799 – II 1800",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1800,
+   "months": "III–VII",
+   "place": "Kožlany",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1800,
+   "months": "IX–XI",
+   "place": "Kožlany",
+   "by": "ondrnovy"
+  },
+  {
    "scan": 62,
    "type": "Z",
    "place": "Kožlany",
    "year": 1800,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1801,
+   "months": "II–VI",
+   "place": "Kožlany",
+   "note": "pak navazuje Kožlany 06",
    "by": "ondrnovy"
   },
   {
