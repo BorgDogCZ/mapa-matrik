@@ -45,6 +45,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-16"
+  },
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-17"
   }
  ],
  "points": [
@@ -259,6 +263,15 @@
    "scan": 122,
    "type": "O",
    "year": 1837,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1802,
+   "place": "Kožlany",
+   "note": "pravá strana, V 1801 – X 1802; vlevo oddaní 1838",
    "by": "ondrnovy"
   },
   {
