@@ -1,0 +1,132 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chvalenice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/chvalenice-08",
+ "signature": "Chválenice 08",
+ "parish": "Chválenice",
+ "records": {
+  "Z": "1755–1840"
+ },
+ "places": [
+  "Nezvěstice",
+  "Olešná",
+  "Šťáhlavice"
+ ],
+ "place_codes": {
+  "Nezvěstice": 104477,
+  "Olešná": 104485,
+  "Šťáhlavice": 163147
+ },
+ "order": "mixed",
+ "scans": 72,
+ "language": "latina, němčina, čeština",
+ "district": "Plzeň-město",
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1755,
+   "note": "začátek knihy, všechny vsi",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1772,
+   "months": "II–VII",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1783,
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "place": "Nezvěstice",
+   "note": "začátek oddílu Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1795,
+   "year_to": 1803,
+   "page": "27",
+   "place": "Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1812,
+   "page": "29",
+   "place": "Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1815,
+   "page": "31",
+   "place": "Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1827,
+   "place": "Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1833,
+   "page": "41",
+   "place": "Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1840,
+   "place": "Nezvěstice",
+   "note": "konec oddílu Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1786,
+   "place": "Šťáhlavice",
+   "note": "začátek oddílu Šťáhlavice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1800,
+   "page": "65",
+   "place": "Šťáhlavice",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-17"
+  }
+ ]
+}

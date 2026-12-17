@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chvalenice-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/chvalenice-14",
+ "signature": "Chválenice 14",
+ "parish": "Chválenice",
+ "records": {
+  "O": "1798–1843"
+ },
+ "places": [
+  "Chválenice",
+  "Nebílovský Borek",
+  "Losiná",
+  "Nezbavětice",
+  "Želčany",
+  "Chouzovy",
+  "Nezvěstice",
+  "Šťáhlavice",
+  "Žákava",
+  "Milínov",
+  "Olešná"
+ ],
+ "place_codes": {
+  "Chválenice": 54950,
+  "Nebílovský Borek": 24040,
+  "Losiná": 53171,
+  "Nezbavětice": 163139,
+  "Želčany": 54968,
+  "Chouzovy": 54941,
+  "Nezvěstice": 104477,
+  "Šťáhlavice": 163147,
+  "Žákava": 104507,
+  "Milínov": 104469,
+  "Olešná": 104485
+ },
+ "order": "by_village",
+ "scans": 127,
+ "language": "čeština, němčina",
+ "district": "Plzeň-jih",
+ "points": [
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1798,
+   "year_to": 1802,
+   "page": "105",
+   "place": "Nezvěstice",
+   "note": "začátek oddílu Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1805,
+   "year_to": 1811,
+   "page": "107",
+   "place": "Nezvěstice",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1798,
+   "year_to": 1801,
+   "page": "124",
+   "place": "Šťáhlavice",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-17"
+  }
+ ]
+}
