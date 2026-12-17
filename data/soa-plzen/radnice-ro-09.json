@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "radnice-ro-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/radnice-ro-09",
+ "signature": "Radnice (RO) 09",
+ "parish": "Radnice",
+ "records": {
+  "N": "1773–1821",
+  "O": "1773–1820",
+  "Z": "1773–1821"
+ },
+ "places": [
+  "Svatá Barbora",
+  "Kamenec",
+  "Lhotka u Radnic",
+  "Němčovice"
+ ],
+ "place_codes": {
+  "Svatá Barbora": 300454,
+  "Kamenec": 62405,
+  "Lhotka u Radnic": 81361,
+  "Němčovice": 103080
+ },
+ "order": "by_village",
+ "scans": 150,
+ "language": "latina, čeština",
+ "district": "Rokycany",
+ "points": [
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1777,
+   "year_to": 1787,
+   "page": "738–739",
+   "place": "Němčovice",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-17"
+  }
+ ]
+}

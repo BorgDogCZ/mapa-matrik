@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "radnice-ro-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/radnice-ro-21",
+ "signature": "Radnice (RO) 21",
+ "parish": "Radnice",
+ "records": {
+  "iN": "1745–1790",
+  "iO": "1745–1790",
+  "iZ": "1745–1790"
+ },
+ "order": "mixed",
+ "scans": 133,
+ "language": "němčina",
+ "district": "Rokycany",
+ "points": [
+  {
+   "scan": 80,
+   "type": "iZ",
+   "page": "164–165",
+   "letters": "C",
+   "note": "po vsích; čísla stran = vesnické knihy",
+   "by": "ondrnovy"
+  },
+  {
+   "scan": 120,
+   "type": "iZ",
+   "page": "244–245",
+   "letters": "Z",
+   "by": "ondrnovy"
+  }
+ ],
+ "sources": [
+  {
+   "by": "ondrnovy",
+   "date": "2026-12-17"
+  }
+ ]
+}
