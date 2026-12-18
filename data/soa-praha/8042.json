@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8042",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8042",
+ "signature": "Lochovice 23",
+ "parish": "Lochovice",
+ "records": {
+  "N": "1873–1877"
+ },
+ "points": [
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1873,
+   "by": "schranka"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1877,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 329
+}
