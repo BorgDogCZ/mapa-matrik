@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11176",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11176",
+ "signature": "Petrovice-PB 10",
+ "parish": "Petrovice-PB",
+ "records": {
+  "N": "1835–1838"
+ },
+ "points": [
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1835,
+   "by": "schranka"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1838,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

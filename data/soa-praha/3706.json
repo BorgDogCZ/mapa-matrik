@@ -23,12 +23,22 @@
    "year": 1810,
    "months": "I",
    "by": "pe-pan"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1804,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
   }
  ]
 }

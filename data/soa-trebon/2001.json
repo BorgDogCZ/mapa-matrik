@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2001",
+ "url": "https://digi.ceskearchivy.cz/2001",
+ "signature": "Albrechtice nad Vltavou 1",
+ "parish": "Albrechtice nad Vltavou",
+ "records": {
+  "N": "1755"
+ },
+ "points": [
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1755,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}
