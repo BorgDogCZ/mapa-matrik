@@ -16,12 +16,22 @@
    "year": 1850,
    "months": "XII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1851,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
   }
  ]
 }

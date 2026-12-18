@@ -11,15 +11,45 @@
  },
  "points": [
   {
+   "scan": 2,
+   "type": "O",
+   "year": 1793,
+   "by": "schranka"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
    "scan": 8,
    "type": "O",
    "year": 1800,
    "by": "schranka"
   },
   {
+   "scan": 11,
+   "type": "O",
+   "year": 1808,
+   "by": "schranka"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1816,
+   "by": "schranka"
+  },
+  {
    "scan": 21,
    "type": "O",
    "year": 1825,
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1826,
    "by": "schranka"
   },
   {

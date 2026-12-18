@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11167",
+ "url": "https://ebadatelna.soapraha.cz/d/11167",
+ "signature": "Petrovice NOZ",
+ "parish": "Petrovice NOZ",
+ "records": {
+  "N": "1770"
+ },
+ "points": [
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1770,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

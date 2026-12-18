@@ -16,12 +16,28 @@
    "year": 1875,
    "months": "III",
    "by": "matriky-index"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1878,
+   "by": "schranka"
+  },
+  {
+   "scan": 253,
+   "type": "N",
+   "year": 1882,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-15"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
   }
  ]
 }
