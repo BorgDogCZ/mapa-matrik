@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12868",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12868",
+ "signature": "Pičín 11",
+ "parish": "Pičín",
+ "records": {
+  "O": "1845"
+ },
+ "points": [
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1845,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 195
+}

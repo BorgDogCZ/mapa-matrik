@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8030",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8030",
+ "signature": "Lochovice 11",
+ "parish": "Lochovice",
+ "records": {
+  "N": "1851"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1851,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 216
+}

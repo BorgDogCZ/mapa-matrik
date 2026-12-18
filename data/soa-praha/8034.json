@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8034",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8034",
+ "signature": "Lochovice 15",
+ "parish": "Lochovice",
+ "records": {
+  "O": "1836–1839"
+ },
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1836,
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1839,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 208
+}
