@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3362",
+ "url": "https://digi.ceskearchivy.cz/3362",
+ "signature": "Dražice 14",
+ "parish": "Dražice",
+ "records": {
+  "Z": "1805–1833"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1814,
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1821,
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1828,
+   "by": "schranka"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1830,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "places": [
+  "Dražice"
+ ],
+ "place_codes": {
+  "Dražice": 32166
+ }
+}

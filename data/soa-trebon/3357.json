@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3357",
+ "url": "https://digi.ceskearchivy.cz/3357",
+ "signature": "Dražice 9",
+ "parish": "Dražice",
+ "records": {
+  "O": "1787–1805"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1788,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "places": [
+  "Dražice"
+ ],
+ "place_codes": {
+  "Dražice": 32166
+ }
+}

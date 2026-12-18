@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "12008",
+ "url": "https://digi.ceskearchivy.cz/12008",
+ "signature": "Tábor 40A",
+ "parish": "Tábor",
+ "records": {
+  "O": "1928–1938"
+ },
+ "points": [
+  {
+   "scan": 380,
+   "type": "O",
+   "year": 1936,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "places": [
+  "Dražice"
+ ],
+ "place_codes": {
+  "Dražice": 32166
+ }
+}
