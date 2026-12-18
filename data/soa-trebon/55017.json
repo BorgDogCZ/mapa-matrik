@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "55017",
+ "url": "https://digi.ceskearchivy.cz/55017",
+ "signature": "Soupis",
+ "parish": "Soupis",
+ "records": {
+  "O": "1587–1689"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1665,
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1679,
+   "by": "schranka"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1679,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "places": [
+  "Dražice"
+ ],
+ "place_codes": {
+  "Dražice": 32166
+ }
+}
