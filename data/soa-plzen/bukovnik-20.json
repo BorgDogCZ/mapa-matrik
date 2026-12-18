@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-20",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-20",
+ "signature": "Bukovník 20",
+ "parish": "Bukovník",
+ "records": {
+  "O": "1871–1893"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1871,
+   "by": "schranka"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1893,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 198
+}

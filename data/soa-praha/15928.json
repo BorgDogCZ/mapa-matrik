@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15928",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15928",
+ "signature": "Lochovice 32",
+ "parish": "Lochovice",
+ "records": {
+  "O": "1943"
+ },
+ "points": [
+  {
+   "scan": 260,
+   "type": "O",
+   "year": 1943,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 318
+}

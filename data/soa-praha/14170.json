@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14170",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14170",
+ "signature": "Lochovice 29",
+ "parish": "Lochovice",
+ "records": {
+  "N": "1897–1907"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1897,
+   "by": "schranka"
+  },
+  {
+   "scan": 273,
+   "type": "N",
+   "year": 1907,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 416
+}

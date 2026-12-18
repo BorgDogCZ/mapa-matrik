@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-11",
+ "signature": "Bukovník 11",
+ "parish": "Bukovník",
+ "records": {
+  "N": "1841–1848"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1841,
+   "by": "schranka"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1848,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 179
+}

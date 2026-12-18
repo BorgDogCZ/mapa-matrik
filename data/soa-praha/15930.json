@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15930",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15930",
+ "signature": "Lochovice 34",
+ "parish": "Lochovice",
+ "records": {
+  "Z": "1925–1938"
+ },
+ "points": [
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1925,
+   "by": "schranka"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1929,
+   "by": "schranka"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1938,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 302
+}
