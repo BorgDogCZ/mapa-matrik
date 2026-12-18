@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6194",
+ "url": "https://digi.ceskearchivy.cz/6194",
+ "signature": "Opařany 14",
+ "parish": "Opařany",
+ "records": {
+  "Z": "1840–1874"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1852,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

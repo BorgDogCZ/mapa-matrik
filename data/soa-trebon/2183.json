@@ -11,9 +11,39 @@
  },
  "points": [
   {
+   "scan": 65,
+   "type": "Z",
+   "year": 1826,
+   "by": "schranka"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1827,
+   "by": "schranka"
+  },
+  {
    "scan": 68,
    "type": "Z",
    "year": 1824,
+   "by": "schranka"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1793,
    "by": "schranka"
   }
  ],
@@ -21,6 +51,10 @@
   {
    "by": "schranka",
    "date": "2026-11-25"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
   }
  ]
 }

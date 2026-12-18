@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5557",
+ "url": "https://digi.ceskearchivy.cz/5557",
+ "signature": "Milevsko 25",
+ "parish": "Milevsko",
+ "records": {
+  "O": "1886–1905"
+ },
+ "points": [
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1892,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}
