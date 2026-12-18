@@ -11,6 +11,18 @@
  },
  "points": [
   {
+   "scan": 34,
+   "type": "Z",
+   "year": 1842,
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1844,
+   "by": "schranka"
+  },
+  {
    "scan": 41,
    "type": "Z",
    "year": 1845,
@@ -18,6 +30,12 @@
   },
   {
    "scan": 46,
+   "type": "Z",
+   "year": 1846,
+   "by": "schranka"
+  },
+  {
+   "scan": 47,
    "type": "Z",
    "year": 1846,
    "by": "schranka"
@@ -41,9 +59,27 @@
    "by": "schranka"
   },
   {
+   "scan": 102,
+   "type": "Z",
+   "year": 1858,
+   "by": "schranka"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1866,
+   "by": "schranka"
+  },
+  {
    "scan": 143,
    "type": "Z",
    "year": 1867,
+   "by": "schranka"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1873,
    "by": "schranka"
   },
   {
@@ -56,6 +92,12 @@
    "scan": 214,
    "type": "Z",
    "year": 1878,
+   "by": "schranka"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1884,
    "by": "schranka"
   },
   {

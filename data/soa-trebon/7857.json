@@ -17,6 +17,12 @@
    "by": "schranka"
   },
   {
+   "scan": 91,
+   "type": "N",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
    "scan": 146,
    "type": "N",
    "year": 1760,
@@ -35,9 +41,21 @@
    "by": "schranka"
   },
   {
+   "scan": 230,
+   "type": "N",
+   "year": 1766,
+   "by": "schranka"
+  },
+  {
    "scan": 238,
    "type": "N",
    "year": 1767,
+   "by": "schranka"
+  },
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1769,
    "by": "schranka"
   },
   {
@@ -56,6 +74,12 @@
    "scan": 367,
    "type": "N",
    "year": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 402,
+   "type": "N",
+   "year": 1776,
    "by": "schranka"
   }
  ],

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4099",
+ "url": "https://digi.ceskearchivy.cz/4099",
+ "signature": "Choustník",
+ "parish": "Choustník",
+ "records": {
+  "N": "1822–1841"
+ },
+ "points": [
+  {
+   "scan": 222,
+   "type": "N",
+   "year": 1825,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}
