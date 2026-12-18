@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14471",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14471",
+ "signature": "Zdice 22",
+ "parish": "Zdice",
+ "records": {
+  "O": "1922–1944"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1924,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1933,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

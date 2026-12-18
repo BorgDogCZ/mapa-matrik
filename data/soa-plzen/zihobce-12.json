@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "zihobce-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/zihobce-12",
+ "signature": "Žihobce 12",
+ "parish": "Žihobce",
+ "records": {
+  "Z": "1938–1942"
+ },
+ "points": [
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1938,
+   "by": "schranka"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1939,
+   "by": "schranka"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1942,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 121
+}

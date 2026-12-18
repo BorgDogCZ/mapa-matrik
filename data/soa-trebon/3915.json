@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3915",
+ "url": "https://digi.ceskearchivy.cz/3915",
+ "signature": "Radenín",
+ "parish": "Radenín",
+ "records": {
+  "O": "1810–1855"
+ },
+ "points": [
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1823,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9108",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9108",
+ "signature": "Zdice 14",
+ "parish": "Zdice",
+ "records": {
+  "N": "1884–1895"
+ },
+ "points": [
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1892,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

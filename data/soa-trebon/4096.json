@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4096",
+ "url": "https://digi.ceskearchivy.cz/4096",
+ "signature": "Choustník N/O/Z",
+ "parish": "Choustník N/O/Z",
+ "records": {
+  "O": "1775–1784",
+  "N": "1775–1784",
+  "Z": "1775–1784"
+ },
+ "points": [
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1782,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}
