@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7914",
+ "url": "https://digi.ceskearchivy.cz/7914",
+ "signature": "Tábor",
+ "parish": "Tábor",
+ "records": {
+  "O": "1776"
+ },
+ "points": [
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1776,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

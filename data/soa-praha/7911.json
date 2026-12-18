@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "7911",
+ "url": "https://ebadatelna.soapraha.cz/d/7911",
+ "signature": "Všeradice",
+ "parish": "Všeradice",
+ "records": {
+  "N": "1801"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1801,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}
