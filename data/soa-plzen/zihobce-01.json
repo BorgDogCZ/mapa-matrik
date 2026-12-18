@@ -7,7 +7,7 @@
  "signature": "Žihobce 01, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Žihobce",
  "records": {
-  "O": "1809"
+  "O": "1795–1809"
  },
  "points": [
   {
@@ -16,12 +16,22 @@
    "year": 1809,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "O",
+   "year": 1795,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
   }
  ],
  "notes": [

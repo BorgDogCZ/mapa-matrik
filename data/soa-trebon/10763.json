@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10763",
+ "url": "https://digi.ceskearchivy.cz/10763",
+ "signature": "Mladá Vožice 20A",
+ "parish": "Mladá Vožice",
+ "records": {
+  "O": "1871–1945"
+ },
+ "points": [
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1917,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-08",
+ "signature": "Bukovník 08",
+ "parish": "Bukovník",
+ "records": {
+  "N": "1799–1802"
+ },
+ "points": [
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1802,
+   "by": "schranka"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1799,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 214
+}
