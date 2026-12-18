@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7891",
+ "url": "https://digi.ceskearchivy.cz/7891",
+ "signature": "Tábor 38",
+ "parish": "Tábor",
+ "records": {
+  "O": "1909–1918"
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1910,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

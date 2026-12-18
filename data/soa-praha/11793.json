@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11793",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11793",
+ "signature": "Počepice 30",
+ "parish": "Počepice",
+ "records": {
+  "N": "1869–1893"
+ },
+ "points": [
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1875,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

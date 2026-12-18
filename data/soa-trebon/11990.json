@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11990",
+ "url": "https://digi.ceskearchivy.cz/11990",
+ "signature": "Tábor 25C",
+ "parish": "Tábor",
+ "records": {
+  "N": "1909–1912"
+ },
+ "points": [
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1911,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}
