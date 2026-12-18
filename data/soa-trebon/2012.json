@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2012",
+ "url": "https://digi.ceskearchivy.cz/2012",
+ "signature": "Albrechtice nad Vltavou 9",
+ "parish": "Albrechtice nad Vltavou",
+ "records": {
+  "O": "1856–1888"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1858,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

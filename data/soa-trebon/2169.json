@@ -18,6 +18,12 @@
    "by": "matriky-index"
   },
   {
+   "scan": 23,
+   "type": "N",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
    "scan": 84,
    "type": "N",
    "year": 1781,
@@ -48,6 +54,24 @@
    "months": "X–XII",
    "place": "Bojenice",
    "by": "vmachek"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1784,
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1795,
+   "by": "schranka"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1800,
+   "by": "schranka"
   },
   {
    "scan": 134,
@@ -87,6 +111,72 @@
    "year_to": 1799,
    "place": "Zběšice",
    "by": "vmachek"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1797,
+   "by": "schranka"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1801,
+   "by": "schranka"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1786,
+   "by": "schranka"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1791,
+   "by": "schranka"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1792,
+   "by": "schranka"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1793,
+   "by": "schranka"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1798,
+   "by": "schranka"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1787,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -101,6 +191,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-14"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
   }
  ]
 }

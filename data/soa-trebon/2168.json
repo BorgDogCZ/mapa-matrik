@@ -7,9 +7,35 @@
  "signature": "Bernartice 4 1751-1784",
  "parish": "Bernartice 4",
  "records": {
-  "O": "1751–1784"
+  "O": "1751–1784",
+  "N": "1755–1761",
+  "Z": "1755–1769"
  },
  "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1757,
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1761,
+   "by": "schranka"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1756,
+   "by": "schranka"
+  },
   {
    "scan": 150,
    "type": "O",
@@ -18,11 +44,41 @@
    "by": "matriky-index"
   },
   {
+   "scan": 159,
+   "type": "O",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
+   "scan": 166,
+   "type": "O",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
    "scan": 174,
    "type": "O",
    "year": 1780,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1779,
+   "by": "schranka"
   },
   {
    "scan": 175,
@@ -43,6 +99,42 @@
    "year": 1781,
    "year_to": 1782,
    "by": "vmachek"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1784,
+   "by": "schranka"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1755,
+   "by": "schranka"
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1769,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -53,6 +145,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-04"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
   }
  ]
 }

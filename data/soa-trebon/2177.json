@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2177",
+ "url": "https://digi.ceskearchivy.cz/2177",
+ "signature": "Bernartice 13",
+ "parish": "Bernartice",
+ "records": {
+  "N": "1892–1902"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1893,
+   "by": "schranka"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1897,
+   "by": "schranka"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1899,
+   "by": "schranka"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1900,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

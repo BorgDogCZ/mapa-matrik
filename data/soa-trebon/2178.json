@@ -32,6 +32,36 @@
    "year_to": 1789,
    "place": "Bojenice",
    "by": "vmachek"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1796,
+   "by": "schranka"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1822,
+   "by": "schranka"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1809,
+   "by": "schranka"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1825,
+   "by": "schranka"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1789,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -42,6 +72,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-14"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
   }
  ],
  "order": "by_village"
