@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7879",
+ "url": "https://digi.ceskearchivy.cz/7879",
+ "signature": "Tábor 26",
+ "parish": "Tábor",
+ "records": {
+  "O": "1743–1781"
+ },
+ "points": [
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1758,
+   "by": "schranka"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1761,
+   "by": "schranka"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1781,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "places": [
+  "Dražice"
+ ],
+ "place_codes": {
+  "Dražice": 32166
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7854",
+ "url": "https://digi.ceskearchivy.cz/7854",
+ "signature": "Tábor 1",
+ "parish": "Tábor",
+ "records": {
+  "N": "1673–1695",
+  "O": "1680–1696",
+  "Z": "1697"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1673,
+   "by": "schranka"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1673,
+   "by": "schranka"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1691,
+   "by": "schranka"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1692,
+   "by": "schranka"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1695,
+   "by": "schranka"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1680,
+   "by": "schranka"
+  },
+  {
+   "scan": 186,
+   "type": "O",
+   "year": 1681,
+   "by": "schranka"
+  },
+  {
+   "scan": 189,
+   "type": "O",
+   "year": 1682,
+   "by": "schranka"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1684,
+   "by": "schranka"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1685,
+   "by": "schranka"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1687,
+   "by": "schranka"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1689,
+   "by": "schranka"
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1695,
+   "by": "schranka"
+  },
+  {
+   "scan": 211,
+   "type": "O",
+   "year": 1696,
+   "by": "schranka"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1697,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "places": [
+  "Dražice"
+ ],
+ "place_codes": {
+  "Dražice": 32166
+ }
+}

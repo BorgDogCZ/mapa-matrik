@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9804",
+ "url": "https://digi.ceskearchivy.cz/9804",
+ "signature": "Dražice 11A",
+ "parish": "Dražice",
+ "records": {
+  "O": "1904–1949"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1912,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "places": [
+  "Dražice"
+ ],
+ "place_codes": {
+  "Dražice": 32166
+ }
+}
