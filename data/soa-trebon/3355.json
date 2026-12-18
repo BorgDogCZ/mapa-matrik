@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3355",
+ "url": "https://digi.ceskearchivy.cz/3355",
+ "signature": "Dražice 7",
+ "parish": "Dražice",
+ "records": {
+  "N": "1852–1880"
+ },
+ "points": [
+  {
+   "scan": 387,
+   "type": "N",
+   "year": 1873,
+   "by": "schranka"
+  },
+  {
+   "scan": 416,
+   "type": "N",
+   "year": 1875,
+   "by": "schranka"
+  },
+  {
+   "scan": 454,
+   "type": "N",
+   "year": 1877,
+   "by": "schranka"
+  },
+  {
+   "scan": 488,
+   "type": "N",
+   "year": 1879,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "places": [
+  "Dražice"
+ ],
+ "place_codes": {
+  "Dražice": 32166
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "13182",
+ "url": "https://digi.ceskearchivy.cz/13182",
+ "signature": "Tábor 2",
+ "parish": "Tábor",
+ "records": {
+  "O": "1939–1943"
+ },
+ "points": [
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1943,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "places": [
+  "Dražice"
+ ],
+ "place_codes": {
+  "Dražice": 32166
+ }
+}
