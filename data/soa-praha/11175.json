@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11175",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11175",
+ "signature": "Petrovice-PB 09",
+ "parish": "Petrovice-PB",
+ "records": {
+  "N": "1798"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1798,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}
