@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-33",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-33",
+ "signature": "Bukovník 33",
+ "parish": "Bukovník",
+ "records": {
+  "Z": "1918–1923"
+ },
+ "points": [
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1918,
+   "by": "schranka"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1923,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 417
+}

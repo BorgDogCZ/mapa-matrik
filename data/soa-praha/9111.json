@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9111",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9111",
+ "signature": "Zdice 17",
+ "parish": "Zdice",
+ "records": {
+  "N": "1896–1904"
+ },
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1899,
+   "by": "schranka"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1902,
+   "by": "schranka"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1903,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

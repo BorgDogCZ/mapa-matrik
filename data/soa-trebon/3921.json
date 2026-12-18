@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3921",
+ "url": "https://digi.ceskearchivy.cz/3921",
+ "signature": "Hroby Radenín",
+ "parish": "Hroby Radenín",
+ "records": {
+  "N": "1756–1814"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1756,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "rabi-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/rabi-01",
+ "signature": "Rabí 01",
+ "parish": "Rabí",
+ "records": {
+  "Z": "1896–1904"
+ },
+ "points": [
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1896,
+   "by": "schranka"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1904,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ],
+ "scans": 122
+}
