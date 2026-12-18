@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6151",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6151",
+ "signature": "Jince 09",
+ "parish": "Jince",
+ "records": {
+  "N": "1848–1853"
+ },
+ "points": [
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1848,
+   "by": "schranka"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1851,
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1852,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}
