@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4506",
+ "url": "https://digi.ceskearchivy.cz/4506",
+ "signature": "Jistebnice",
+ "parish": "Jistebnice",
+ "records": {
+  "N": "1799–1809"
+ },
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1802,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-18"
+  }
+ ]
+}
