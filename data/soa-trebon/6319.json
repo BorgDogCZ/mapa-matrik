@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6319",
+ "url": "https://digi.ceskearchivy.cz/6319",
+ "signature": "kniha 11",
+ "parish": "Pelhřimov",
+ "records": {
+  "N": "1886–1895"
+ },
+ "points": [
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1893,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "places": [
+  "Pelhřimov"
+ ],
+ "place_codes": {
+  "Pelhřimov": 404292
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4241",
+ "url": "https://digi.ceskearchivy.cz/4241",
+ "signature": "kniha 24",
+ "parish": "Chýnov",
+ "records": {
+  "Z": "1797–1841"
+ },
+ "points": [
+  {
+   "scan": 271,
+   "type": "Z",
+   "year": 1833,
+   "place": "Záhostice",
+   "by": "schranka"
+  },
+  {
+   "scan": 272,
+   "type": "Z",
+   "year": 1833,
+   "place": "Záhostice",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "places": [
+  "Chýnov",
+  "Záhostice"
+ ],
+ "place_codes": {
+  "Chýnov": 55476,
+  "Záhostice": 55484
+ }
+}
