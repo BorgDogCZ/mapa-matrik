@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4108",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4108",
+ "signature": "Borotice 22",
+ "parish": "Borotice",
+ "records": {
+  "Z": "1915–1932"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1915,
+   "by": "schranka"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1918,
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1925,
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1926,
+   "by": "schranka"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1932,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 101,
+ "places": [
+  "Drevníky"
+ ],
+ "place_codes": {
+  "Drevníky": 32379
+ }
+}

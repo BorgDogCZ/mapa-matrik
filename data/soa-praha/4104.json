@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4104",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4104",
+ "signature": "Borotice 18",
+ "parish": "Borotice",
+ "records": {
+  "N": "1891–1899"
+ },
+ "points": [
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1892,
+   "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1895,
+   "by": "schranka"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1896,
+   "by": "schranka"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1897,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 198,
+ "places": [
+  "Drevníky"
+ ],
+ "place_codes": {
+  "Drevníky": 32379
+ }
+}

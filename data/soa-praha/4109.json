@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4109",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4109",
+ "signature": "Borotice 23",
+ "parish": "Borotice",
+ "records": {
+  "O": "1887–1911"
+ },
+ "points": [
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1902,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 191,
+ "places": [
+  "Drevníky"
+ ],
+ "place_codes": {
+  "Drevníky": 32379
+ }
+}
