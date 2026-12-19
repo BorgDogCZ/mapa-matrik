@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-03",
+ "signature": "Staňkov 03",
+ "parish": "Staňkov",
+ "records": {
+  "N": "1726–1793"
+ },
+ "points": [
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1787,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mrakov-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/mrakov-19",
+ "signature": "Mrákov 19",
+ "parish": "Mrákov",
+ "records": {
+  "N": "1890–1923"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1898,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}
