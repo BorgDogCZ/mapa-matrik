@@ -12,6 +12,12 @@
  "scans": 309,
  "points": [
   {
+   "scan": 43,
+   "type": "O",
+   "year": 1919,
+   "by": "schranka"
+  },
+  {
    "scan": 45,
    "type": "O",
    "year": 1919,
@@ -51,6 +57,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-15"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
   }
  ]
 }

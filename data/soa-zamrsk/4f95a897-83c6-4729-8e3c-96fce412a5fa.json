@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4f95a897-83c6-4729-8e3c-96fce412a5fa",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4f95a897-83c6-4729-8e3c-96fce412a5fa",
+ "signature": "124-1",
+ "parish": "Pecka",
+ "records": {
+  "N": "1655–1718",
+  "O": "1655–1718",
+  "Z": "1655–1718"
+ },
+ "points": [
+  {
+   "scan": 356,
+   "type": "N",
+   "year": 1666,
+   "by": "schranka"
+  },
+  {
+   "scan": 363,
+   "type": "N",
+   "year": 1692,
+   "place": "Kal",
+   "by": "schranka"
+  },
+  {
+   "scan": 368,
+   "type": "N",
+   "year": 1704,
+   "place": "Kal",
+   "by": "schranka"
+  },
+  {
+   "scan": 502,
+   "type": "O",
+   "year": 1656,
+   "by": "schranka"
+  },
+  {
+   "scan": 684,
+   "type": "Z",
+   "year": 1697,
+   "by": "schranka"
+  },
+  {
+   "scan": 685,
+   "type": "Z",
+   "year": 1697,
+   "by": "schranka"
+  },
+  {
+   "scan": 711,
+   "type": "Z",
+   "year": 1715,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 717,
+ "places": [
+  "Pecka",
+  "Lhota u Pecky",
+  "Staňkov",
+  "Bělá u Pecky",
+  "Radkyně",
+  "Stupná",
+  "Borovnice",
+  "Borovnička",
+  "Kal"
+ ],
+ "place_codes": {
+  "Pecka": 118699,
+  "Staňkov": 118702,
+  "Bělá u Pecky": 1821,
+  "Radkyně": 1856,
+  "Stupná": 181722,
+  "Kal": 62103
+ }
+}

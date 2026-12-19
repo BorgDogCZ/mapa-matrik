@@ -12,6 +12,18 @@
  },
  "points": [
   {
+   "scan": 22,
+   "type": "N",
+   "year": 1747,
+   "by": "schranka"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
    "scan": 134,
    "type": "N",
    "year": 1763,
@@ -33,11 +45,29 @@
    "by": "pe-pan"
   },
   {
+   "scan": 178,
+   "type": "N",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
    "scan": 285,
    "type": "N",
    "year": 1780,
    "months": "VIII",
    "by": "pe-pan"
+  },
+  {
+   "scan": 304,
+   "type": "O",
+   "year": 1749,
+   "by": "schranka"
+  },
+  {
+   "scan": 310,
+   "type": "O",
+   "year": 1752,
+   "by": "schranka"
   },
   {
    "scan": 316,
@@ -70,6 +100,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
   }
  ]
 }

@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "586c71eb-1bb1-437c-804d-03343bcd631f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/586c71eb-1bb1-437c-804d-03343bcd631f",
+ "signature": "124-2",
+ "parish": "Pecka",
+ "records": {
+  "N": "1718–1774",
+  "O": "1718–1774",
+  "Z": "1718–1774"
+ },
+ "points": [
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1753,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 329,
+ "places": [
+  "Pecka",
+  "Bělá u Pecky",
+  "Bukovina u Pecky",
+  "Dolní Javoří",
+  "Horní Javoří",
+  "Kal",
+  "Lhota u Pecky",
+  "Staňkov",
+  "Stupná",
+  "Uhlíře",
+  "Vidonice"
+ ],
+ "place_codes": {
+  "Pecka": 118699,
+  "Bělá u Pecky": 1821,
+  "Bukovina u Pecky": 16101,
+  "Dolní Javoří": 1830,
+  "Horní Javoří": 1848,
+  "Kal": 62103,
+  "Staňkov": 118702,
+  "Stupná": 181722,
+  "Uhlíře": 1864,
+  "Vidonice": 181749
+ }
+}

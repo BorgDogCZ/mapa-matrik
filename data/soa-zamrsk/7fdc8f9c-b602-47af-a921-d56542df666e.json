@@ -11,6 +11,12 @@
  },
  "points": [
   {
+   "scan": 69,
+   "type": "N",
+   "year": 1791,
+   "by": "schranka"
+  },
+  {
    "scan": 309,
    "type": "N",
    "year": 1819,
@@ -51,6 +57,13 @@
    "year": 1816,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 421,
+   "type": "N",
+   "year": 1786,
+   "place": "Trotina",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -61,6 +74,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
   }
  ]
 }
