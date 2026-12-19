@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8021",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8021",
+ "signature": "Lochovice",
+ "parish": "Lochovice",
+ "records": {
+  "N": "1726–1727",
+  "O": "1716–1725"
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1726,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1727,
+   "by": "schranka"
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1716,
+   "by": "schranka"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1717,
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1725,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8020",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8020",
+ "signature": "Lochovice",
+ "parish": "Lochovice",
+ "records": {
+  "N": "1696",
+  "O": "1685"
+ },
+ "points": [
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1696,
+   "by": "schranka"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1685,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}
