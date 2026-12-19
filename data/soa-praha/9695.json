@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9695",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9695",
+ "signature": "Žebrák",
+ "parish": "Žebrák",
+ "records": {
+  "N": "1663–1743",
+  "O": "1663–1743",
+  "Z": "1663–1743"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1716,
+   "by": "schranka"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1717,
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1738,
+   "by": "schranka"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1740,
+   "by": "schranka"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1742,
+   "by": "schranka"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1743,
+   "by": "schranka"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1727,
+   "by": "schranka"
+  },
+  {
+   "scan": 255,
+   "type": "O",
+   "year": 1743,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}
