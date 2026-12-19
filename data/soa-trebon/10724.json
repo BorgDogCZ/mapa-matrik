@@ -1,0 +1,128 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10724",
+ "url": "https://digi.ceskearchivy.cz/10724",
+ "signature": "Malšín",
+ "parish": "Malšín",
+ "records": {
+  "Z": "1882–1941"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1886,
+   "by": "schranka"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1886,
+   "by": "schranka"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1889,
+   "by": "schranka"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1900,
+   "by": "schranka"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1901,
+   "by": "schranka"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "year": 1901,
+   "by": "schranka"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1909,
+   "by": "schranka"
+  },
+  {
+   "scan": 295,
+   "type": "Z",
+   "year": 1916,
+   "by": "schranka"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1916,
+   "by": "schranka"
+  },
+  {
+   "scan": 308,
+   "type": "Z",
+   "year": 1917,
+   "by": "schranka"
+  },
+  {
+   "scan": 334,
+   "type": "Z",
+   "year": 1921,
+   "by": "schranka"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1922,
+   "by": "schranka"
+  },
+  {
+   "scan": 385,
+   "type": "Z",
+   "year": 1929,
+   "by": "schranka"
+  },
+  {
+   "scan": 403,
+   "type": "Z",
+   "year": 1931,
+   "by": "schranka"
+  },
+  {
+   "scan": 407,
+   "type": "Z",
+   "year": 1932,
+   "by": "schranka"
+  },
+  {
+   "scan": 410,
+   "type": "Z",
+   "year": 1932,
+   "by": "schranka"
+  },
+  {
+   "scan": 418,
+   "type": "Z",
+   "year": 1934,
+   "by": "schranka"
+  },
+  {
+   "scan": 446,
+   "type": "Z",
+   "year": 1938,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10721",
+ "url": "https://digi.ceskearchivy.cz/10721",
+ "signature": "Malšín",
+ "parish": "Malšín",
+ "records": {
+  "N": "1874–1918"
+ },
+ "points": [
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1880,
+   "by": "schranka"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1891,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}
