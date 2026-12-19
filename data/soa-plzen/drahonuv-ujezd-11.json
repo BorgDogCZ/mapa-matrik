@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "drahonuv-ujezd-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/drahonuv-ujezd-11",
+ "signature": "Drahoňův Újezd 11",
+ "parish": "Drahoňův Újezd",
+ "records": {
+  "Z": "1765–1798"
+ },
+ "points": [
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1765,
+   "by": "schranka"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1774,
+   "by": "schranka"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1781,
+   "by": "schranka"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1782,
+   "by": "schranka"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1783,
+   "by": "schranka"
+  },
+  {
+   "scan": 270,
+   "type": "Z",
+   "year": 1798,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 334
+}
