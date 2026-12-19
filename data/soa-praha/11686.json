@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11686",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11686",
+ "signature": "Počaply 01",
+ "parish": "Počaply",
+ "records": {
+  "N": "1784–1790"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1789,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8026",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8026",
+ "signature": "Lochovice 07",
+ "parish": "Lochovice",
+ "records": {
+  "N": "1810"
+ },
+ "points": [
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1810,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

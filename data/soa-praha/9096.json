@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9096",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9096",
+ "signature": "Zdice 02",
+ "parish": "Zdice",
+ "records": {
+  "Z": "1785–1813",
+  "O": "1785–1813",
+  "N": "1785–1813"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1801,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1793,
+   "by": "schranka"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1798,
+   "by": "schranka"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1811,
+   "by": "schranka"
+  },
+  {
+   "scan": 233,
+   "type": "O",
+   "year": 1800,
+   "by": "schranka"
+  },
+  {
+   "scan": 252,
+   "type": "O",
+   "year": 1792,
+   "by": "schranka"
+  },
+  {
+   "scan": 262,
+   "type": "O",
+   "year": 1808,
+   "by": "schranka"
+  },
+  {
+   "scan": 270,
+   "type": "O",
+   "year": 1798,
+   "by": "schranka"
+  },
+  {
+   "scan": 335,
+   "type": "Z",
+   "year": 1793,
+   "by": "schranka"
+  },
+  {
+   "scan": 336,
+   "type": "Z",
+   "year": 1796,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 426
+}

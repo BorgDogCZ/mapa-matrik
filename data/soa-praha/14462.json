@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14462",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14462",
+ "signature": "Zdice 21",
+ "parish": "Zdice",
+ "records": {
+  "N": "1905–1915"
+ },
+ "points": [
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1906,
+   "by": "schranka"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1906,
+   "by": "schranka"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1908,
+   "by": "schranka"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1913,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}
