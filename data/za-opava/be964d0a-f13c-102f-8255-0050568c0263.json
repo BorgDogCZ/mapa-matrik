@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be964d0a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be964d0a-f13c-102f-8255-0050568c0263",
+ "signature": "Hněvotín Topolany Ch II",
+ "parish": "Hněvotín Topolany Ch II",
+ "records": {
+  "O": "1754–1781",
+  "N": "1754–1781",
+  "Z": "1754–1781"
+ },
+ "points": [
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1778,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be98a55a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be98a55a-f13c-102f-8255-0050568c0263",
+ "signature": "Pňovice Št XI",
+ "parish": "Pňovice Št XI",
+ "records": {
+  "N": "1883–1919"
+ },
+ "points": [
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1913,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

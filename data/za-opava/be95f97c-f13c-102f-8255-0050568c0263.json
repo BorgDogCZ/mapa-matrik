@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be95f97c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be95f97c-f13c-102f-8255-0050568c0263",
+ "signature": "I-O Těšetice Ch XII",
+ "parish": "I-O Těšetice Ch XII",
+ "records": {
+  "O": "1840–1883"
+ },
+ "points": [
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1847,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

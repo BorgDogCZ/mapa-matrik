@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be960296-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be960296-f13c-102f-8255-0050568c0263",
+ "signature": "Luběnice Rataje Těšetice Ústín Vojnice Ch XII",
+ "parish": "Luběnice Rataje Těšetice Ústín Vojnice Ch XII",
+ "records": {
+  "N": "1651–1762",
+  "O": "1651–1762",
+  "Z": "1651–1762"
+ },
+ "points": [
+  {
+   "scan": 242,
+   "type": "N",
+   "year": 1749,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

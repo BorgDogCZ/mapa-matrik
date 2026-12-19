@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be95fcf6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be95fcf6-f13c-102f-8255-0050568c0263",
+ "signature": "Luběnice Rataje Skalov Těšetice Ústín Vojnice Ch XII",
+ "parish": "Luběnice Rataje Skalov Těšetice Ústín Vojnice Ch XII",
+ "records": {
+  "N": "1784–1823"
+ },
+ "points": [
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1820,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}
