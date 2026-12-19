@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10467",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10467",
+ "signature": "Tmaň 13",
+ "parish": "Tmaň",
+ "records": {
+  "N": "1862–1880"
+ },
+ "points": [
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1871,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 210
+}

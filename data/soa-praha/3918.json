@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "3918",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/3918",
+ "signature": "Beroun 16",
+ "parish": "Beroun",
+ "records": {
+  "O": "1687–1734"
+ },
+ "points": [
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1710,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

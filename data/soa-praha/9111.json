@@ -11,15 +11,39 @@
  },
  "points": [
   {
+   "scan": 44,
+   "type": "N",
+   "year": 1897,
+   "by": "schranka"
+  },
+  {
    "scan": 100,
    "type": "N",
    "year": 1899,
    "by": "schranka"
   },
   {
+   "scan": 105,
+   "type": "N",
+   "year": 1899,
+   "by": "schranka"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1901,
+   "by": "schranka"
+  },
+  {
    "scan": 196,
    "type": "N",
    "year": 1902,
+   "by": "schranka"
+  },
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1903,
    "by": "schranka"
   },
   {
@@ -33,6 +57,10 @@
   {
    "by": "schranka",
    "date": "2026-12-18"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
   }
  ]
 }
