@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11725",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11725",
+ "signature": "Počaply 09",
+ "parish": "Počaply",
+ "records": {
+  "O": "1813–1840"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1818,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

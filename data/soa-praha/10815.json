@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10815",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10815",
+ "signature": "Třebotov 04",
+ "parish": "Třebotov",
+ "records": {
+  "N": "1784–1828"
+ },
+ "points": [
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1816,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

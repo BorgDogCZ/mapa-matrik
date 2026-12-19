@@ -1,0 +1,148 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9095",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9095",
+ "signature": "Zdice 01",
+ "parish": "Zdice",
+ "records": {
+  "Z": "1744–1784",
+  "O": "1744–1784",
+  "N": "1744–1784"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1744,
+   "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1764,
+   "by": "schranka"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1764,
+   "by": "schranka"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1766,
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1769,
+   "by": "schranka"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1770,
+   "by": "schranka"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1776,
+   "by": "schranka"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1781,
+   "by": "schranka"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1752,
+   "by": "schranka"
+  },
+  {
+   "scan": 222,
+   "type": "Z",
+   "year": 1762,
+   "by": "schranka"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1765,
+   "by": "schranka"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1766,
+   "by": "schranka"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1767,
+   "by": "schranka"
+  },
+  {
+   "scan": 300,
+   "type": "O",
+   "year": 1763,
+   "by": "schranka"
+  },
+  {
+   "scan": 308,
+   "type": "O",
+   "year": 1768,
+   "by": "schranka"
+  },
+  {
+   "scan": 313,
+   "type": "O",
+   "year": 1771,
+   "by": "schranka"
+  },
+  {
+   "scan": 324,
+   "type": "O",
+   "year": 1784,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}
