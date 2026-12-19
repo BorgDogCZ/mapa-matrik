@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7152",
+ "url": "https://digi.ceskearchivy.cz/7152/10",
+ "signature": "Senožaty",
+ "parish": "Senožaty",
+ "records": {
+  "O": "1785–1843"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1793,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "places": [
+  "Senožaty"
+ ],
+ "place_codes": {
+  "Senožaty": 147567
+ }
+}
