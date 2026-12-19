@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "99679e3a-fee8-49d4-aeac-5727bbc7c5da",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/99679e3a-fee8-49d4-aeac-5727bbc7c5da",
+ "signature": "Sbírka Východočeského",
+ "parish": "Sbírka Východočeského",
+ "records": {
+  "N": "1890–1901"
+ },
+ "points": [
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1890,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1898,
+   "by": "schranka"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1901,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 167,
+ "places": [
+  "Helvíkovice"
+ ],
+ "place_codes": {
+  "Helvíkovice": 38245
+ }
+}
