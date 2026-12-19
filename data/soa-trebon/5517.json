@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5517",
+ "url": "https://digi.ceskearchivy.cz/5517",
+ "signature": "Malšín 8",
+ "parish": "Malšín",
+ "records": {
+  "O": "1856–1918"
+ },
+ "points": [
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1867,
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1887,
+   "by": "schranka"
+  },
+  {
+   "scan": 217,
+   "type": "O",
+   "year": 1879,
+   "by": "schranka"
+  },
+  {
+   "scan": 222,
+   "type": "O",
+   "year": 1892,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

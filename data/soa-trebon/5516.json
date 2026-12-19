@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5516",
+ "url": "https://digi.ceskearchivy.cz/5516",
+ "signature": "Malšín 7",
+ "parish": "Malšín",
+ "records": {
+  "O": "1794–1856"
+ },
+ "points": [
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1849,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}
