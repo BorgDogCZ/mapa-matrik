@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14178",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14178",
+ "signature": "Hořovice-oú 04",
+ "parish": "Hořovice-oú",
+ "records": {
+  "O": "1923–1929"
+ },
+ "points": [
+  {
+   "scan": 593,
+   "type": "O",
+   "year": 1929,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

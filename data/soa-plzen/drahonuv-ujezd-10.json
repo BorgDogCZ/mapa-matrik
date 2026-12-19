@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "drahonuv-ujezd-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/drahonuv-ujezd-10",
+ "signature": "Drahoňův Újezd 10",
+ "parish": "Drahoňův Újezd",
+ "records": {
+  "Z": "1698–1746"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1698,
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1737,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1740,
+   "by": "schranka"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1742,
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1746,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 165
+}
