@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14253",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14253",
+ "signature": "Borotice 25",
+ "parish": "Borotice",
+ "records": {
+  "N": "1900–1913"
+ },
+ "points": [
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1904,
+   "by": "schranka"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1908,
+   "by": "schranka"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1912,
+   "by": "schranka"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1913,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 241,
+ "places": [
+  "Drevníky"
+ ],
+ "place_codes": {
+  "Drevníky": 32379
+ }
+}
