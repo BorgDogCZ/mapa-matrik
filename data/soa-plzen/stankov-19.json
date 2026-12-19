@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-19",
+ "signature": "Staňkov 19",
+ "parish": "Staňkov",
+ "records": {
+  "Z": "1808–1826"
+ },
+ "points": [
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1817,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

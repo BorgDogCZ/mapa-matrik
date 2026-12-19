@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "stankov-27",
+ "url": "https://www.portafontium.eu/register/soap-pn/stankov-27",
+ "signature": "Staňkov 27",
+ "parish": "Staňkov",
+ "records": {
+  "O": "1827–1900"
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1864,
+   "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1865,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}
