@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4222",
+ "url": "https://digi.ceskearchivy.cz/4222",
+ "signature": "kniha 5",
+ "parish": "Chýnov",
+ "records": {
+  "N": "1785–1793"
+ },
+ "points": [
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1787,
+   "place": "Záhostice",
+   "by": "schranka"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1790,
+   "place": "Záhostice",
+   "by": "schranka"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1792,
+   "place": "Záhostice",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "places": [
+  "Chýnov",
+  "Záhostice"
+ ],
+ "place_codes": {
+  "Chýnov": 55476,
+  "Záhostice": 55484
+ }
+}

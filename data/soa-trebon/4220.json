@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4220",
+ "url": "https://digi.ceskearchivy.cz/4220",
+ "signature": "kniha 3",
+ "parish": "Chýnov",
+ "records": {
+  "N": "1723–1770"
+ },
+ "points": [
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1760,
+   "by": "schranka"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1762,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "places": [
+  "Chýnov",
+  "Záhostice"
+ ],
+ "place_codes": {
+  "Chýnov": 55476,
+  "Záhostice": 55484
+ }
+}

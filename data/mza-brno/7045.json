@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7045",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7045",
+ "signature": "kniha 16203",
+ "parish": "Ruda",
+ "records": {
+  "O": "1847–1900"
+ },
+ "points": [
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1862,
+   "place": "Ruda",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "places": [
+  "Ruda"
+ ],
+ "place_codes": {
+  "Ruda": 143197
+ }
+}

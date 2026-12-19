@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "988",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/988",
+ "signature": "kniha 15789",
+ "parish": "Měřín",
+ "records": {
+  "O": "1868–1910"
+ },
+ "points": [
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1869,
+   "place": "Pavlínov",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "places": [
+  "Měřín",
+  "Pavlínov"
+ ],
+ "place_codes": {
+  "Měřín": 93246,
+  "Pavlínov": 118338
+ }
+}
