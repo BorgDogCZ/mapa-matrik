@@ -17,6 +17,20 @@
    "year": 1813,
    "months": "IV",
    "by": "bammalus"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1825,
+   "place": "Rohoznice",
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1827,
+   "place": "Rohoznice",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -26,6 +40,10 @@
   },
   {
    "by": "matriky-index",
+   "date": "2026-12-19"
+  },
+  {
+   "by": "schranka",
    "date": "2026-12-19"
   }
  ]

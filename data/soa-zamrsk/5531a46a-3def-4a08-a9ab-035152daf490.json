@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5531a46a-3def-4a08-a9ab-035152daf490",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5531a46a-3def-4a08-a9ab-035152daf490",
+ "signature": "101-7807",
+ "parish": "Miletín",
+ "records": {},
+ "points": [
+  {
+   "scan": 65,
+   "type": "iZ",
+   "year": 1888,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 69,
+ "places": [
+  "Bezník",
+  "Borek",
+  "Červená Třemešná",
+  "Dachovy",
+  "Dobeš",
+  "Chroustov",
+  "Jahodná",
+  "Lukaveček",
+  "Miletín",
+  "Miletínek",
+  "Rohoznice",
+  "Tetín",
+  "Trotina",
+  "Vidoň",
+  "Vlkanov",
+  "Želejov"
+ ],
+ "place_codes": {
+  "Bezník": 3816,
+  "Borek": 7561,
+  "Červená Třemešná": 20729,
+  "Dobeš": 88820,
+  "Chroustov": 54259,
+  "Miletín": 94668,
+  "Rohoznice": 140503,
+  "Tetín": 166928,
+  "Vidoň": 166936,
+  "Želejov": 7579
+ }
+}

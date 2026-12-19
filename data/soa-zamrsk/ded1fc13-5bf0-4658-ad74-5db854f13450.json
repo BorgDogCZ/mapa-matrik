@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ded1fc13-5bf0-4658-ad74-5db854f13450",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ded1fc13-5bf0-4658-ad74-5db854f13450",
+ "signature": "101-3341",
+ "parish": "Miletín",
+ "records": {
+  "N": "1867–1886"
+ },
+ "points": [
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1879,
+   "by": "schranka"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1884,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 248,
+ "places": [
+  "Miletín"
+ ],
+ "place_codes": {
+  "Miletín": 94668
+ }
+}

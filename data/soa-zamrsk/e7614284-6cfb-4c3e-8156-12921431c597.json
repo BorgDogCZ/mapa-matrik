@@ -18,11 +18,32 @@
    "by": "bammalus"
   },
   {
+   "scan": 225,
+   "type": "Z",
+   "year": 1844,
+   "place": "Rohoznice",
+   "by": "schranka"
+  },
+  {
+   "scan": 227,
+   "type": "Z",
+   "year": 1849,
+   "place": "Rohoznice",
+   "by": "schranka"
+  },
+  {
    "scan": 236,
    "type": "Z",
    "year": 1823,
    "months": "IV",
    "by": "pe-pan"
+  },
+  {
+   "scan": 313,
+   "type": "Z",
+   "year": 1857,
+   "place": "Rohoznice",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -33,6 +54,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
   }
  ]
 }

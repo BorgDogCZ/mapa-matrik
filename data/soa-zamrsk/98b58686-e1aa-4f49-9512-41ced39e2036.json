@@ -18,6 +18,12 @@
    "by": "pe-pan"
   },
   {
+   "scan": 21,
+   "type": "O",
+   "year": 1781,
+   "by": "schranka"
+  },
+  {
    "scan": 164,
    "type": "O",
    "year": 1793,
@@ -30,6 +36,13 @@
    "year": 1832,
    "months": "II",
    "by": "bammalus"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1815,
+   "place": "Rohoznice",
+   "by": "schranka"
   },
   {
    "scan": 201,
@@ -54,6 +67,10 @@
   {
    "by": "bammalus",
    "date": "2026-12-17"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
   }
  ]
 }
