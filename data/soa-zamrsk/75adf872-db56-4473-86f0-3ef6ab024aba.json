@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "75adf872-db56-4473-86f0-3ef6ab024aba",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/75adf872-db56-4473-86f0-3ef6ab024aba",
+ "signature": "Sbírka Východočeského",
+ "parish": "Sbírka Východočeského",
+ "records": {
+  "O": "1845–1921"
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1845,
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1873,
+   "by": "schranka"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1881,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1882,
+   "by": "schranka"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1887,
+   "by": "schranka"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1892,
+   "by": "schranka"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1897,
+   "by": "schranka"
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1899,
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1899,
+   "by": "schranka"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1914,
+   "by": "schranka"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1914,
+   "by": "schranka"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1921,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 178,
+ "places": [
+  "Helvíkovice"
+ ],
+ "place_codes": {
+  "Helvíkovice": 38245
+ }
+}
