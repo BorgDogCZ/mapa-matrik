@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7157",
+ "url": "https://digi.ceskearchivy.cz/7157/87",
+ "signature": "Senožaty",
+ "parish": "Senožaty",
+ "records": {
+  "Z": "1880–1925"
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1891,
+   "by": "schranka"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1898,
+   "by": "schranka"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1898,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1909,
+   "by": "schranka"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1911,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "places": [
+  "Senožaty"
+ ],
+ "place_codes": {
+  "Senožaty": 147567
+ }
+}
