@@ -11,6 +11,12 @@
  },
  "points": [
   {
+   "scan": 61,
+   "type": "Z",
+   "year": 1887,
+   "by": "schranka"
+  },
+  {
    "scan": 238,
    "type": "Z",
    "year": 1883,
@@ -133,6 +139,10 @@
   {
    "by": "schranka",
    "date": "2026-11-15"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
   }
  ],
  "places": [
