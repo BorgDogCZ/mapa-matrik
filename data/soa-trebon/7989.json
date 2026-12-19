@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7989",
+ "url": "https://digi.ceskearchivy.cz/7989",
+ "signature": "Trhové Sviny 11",
+ "parish": "Trhové Sviny",
+ "records": {
+  "N": "1871–1897"
+ },
+ "points": [
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1879,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}
