@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0bdb9f06-52d0-4d7a-bbcd-30371437ca63",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0bdb9f06-52d0-4d7a-bbcd-30371437ca63",
+ "signature": "Sbírka Východočeského",
+ "parish": "Sbírka Východočeského",
+ "records": {
+  "Z": "1914–1934"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1914,
+   "by": "schranka"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1915,
+   "by": "schranka"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1934,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 257,
+ "places": [
+  "Žamberk"
+ ],
+ "place_codes": {
+  "Žamberk": 411515
+ }
+}

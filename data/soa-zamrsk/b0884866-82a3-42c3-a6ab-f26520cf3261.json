@@ -1,0 +1,99 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b0884866-82a3-42c3-a6ab-f26520cf3261",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b0884866-82a3-42c3-a6ab-f26520cf3261",
+ "signature": "Sbírka Východočeského",
+ "parish": "Sbírka Východočeského",
+ "records": {
+  "N": "1802–1823"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1802,
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1803,
+   "by": "schranka"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1808,
+   "by": "schranka"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1812,
+   "by": "schranka"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1815,
+   "by": "schranka"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1818,
+   "by": "schranka"
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1821,
+   "by": "schranka"
+  },
+  {
+   "scan": 262,
+   "type": "N",
+   "year": 1821,
+   "by": "schranka"
+  },
+  {
+   "scan": 316,
+   "type": "N",
+   "year": 1823,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 530,
+ "places": [
+  "Žamberk"
+ ],
+ "place_codes": {
+  "Žamberk": 411515
+ }
+}

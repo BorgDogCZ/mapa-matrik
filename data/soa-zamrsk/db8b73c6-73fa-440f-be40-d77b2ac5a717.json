@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "db8b73c6-73fa-440f-be40-d77b2ac5a717",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/db8b73c6-73fa-440f-be40-d77b2ac5a717",
+ "signature": "Sbírka Východočeského",
+ "parish": "Sbírka Východočeského",
+ "records": {
+  "Z": "1872–1884"
+ },
+ "points": [
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1872,
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1873,
+   "by": "schranka"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1874,
+   "by": "schranka"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1878,
+   "by": "schranka"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1884,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 294,
+ "places": [
+  "Žamberk"
+ ],
+ "place_codes": {
+  "Žamberk": 411515
+ }
+}

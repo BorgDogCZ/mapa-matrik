@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1ee19b29-1d21-4db0-a8b4-2ddb87ab5bac",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1ee19b29-1d21-4db0-a8b4-2ddb87ab5bac",
+ "signature": "Sbírka Východočeského",
+ "parish": "Sbírka Východočeského",
+ "records": {
+  "O": "1847"
+ },
+ "points": [
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1847,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 290,
+ "places": [
+  "Žamberk"
+ ],
+ "place_codes": {
+  "Žamberk": 411515
+ }
+}
