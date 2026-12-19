@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "drahonuv-ujezd-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/drahonuv-ujezd-08",
+ "signature": "Drahoňův Újezd 08",
+ "parish": "Drahoňův Újezd",
+ "records": {
+  "O": "1803"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1803,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 174
+}

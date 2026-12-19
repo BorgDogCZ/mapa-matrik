@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "drahonuv-ujezd-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/drahonuv-ujezd-12",
+ "signature": "Drahoňův Újezd 12",
+ "parish": "Drahoňův Újezd",
+ "records": {
+  "Z": "1812"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1812,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ],
+ "scans": 135
+}

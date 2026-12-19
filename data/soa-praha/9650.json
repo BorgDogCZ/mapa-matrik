@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9650",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9650",
+ "signature": "Neumětely",
+ "parish": "Neumětely",
+ "records": {
+  "N": "1765–1839"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1784,
+   "by": "schranka"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1784,
+   "by": "schranka"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1811,
+   "by": "schranka"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1815,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

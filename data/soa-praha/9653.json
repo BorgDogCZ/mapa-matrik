@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9653",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9653",
+ "signature": "Neumětely",
+ "parish": "Neumětely",
+ "records": {
+  "Z": "1765–1869"
+ },
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1769,
+   "by": "schranka"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1772,
+   "by": "schranka"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1795,
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1802,
+   "by": "schranka"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1806,
+   "by": "schranka"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1810,
+   "by": "schranka"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1810,
+   "by": "schranka"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1821,
+   "by": "schranka"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1834,
+   "by": "schranka"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1840,
+   "by": "schranka"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1840,
+   "by": "schranka"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1842,
+   "by": "schranka"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1843,
+   "by": "schranka"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1853,
+   "by": "schranka"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1860,
+   "by": "schranka"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1866,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

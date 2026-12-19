@@ -12,6 +12,36 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "O",
+   "year": 1686,
+   "by": "schranka"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1700,
+   "by": "schranka"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1705,
+   "by": "schranka"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1708,
+   "by": "schranka"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1709,
+   "by": "schranka"
+  },
+  {
    "scan": 25,
    "type": "O",
    "year": 1710,
@@ -39,6 +69,12 @@
    "by": "pe-pan"
   },
   {
+   "scan": 60,
+   "type": "O",
+   "year": 1734,
+   "by": "schranka"
+  },
+  {
    "scan": 68,
    "type": "O",
    "year": 1735,
@@ -58,6 +94,18 @@
    "year": 1738,
    "months": "IV",
    "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1739,
+   "by": "schranka"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1740,
+   "by": "schranka"
   },
   {
    "scan": 110,
@@ -106,6 +154,12 @@
    "year": 1765,
    "months": "XI",
    "by": "pe-pan"
+  },
+  {
+   "scan": 217,
+   "type": "O",
+   "year": 1766,
+   "by": "schranka"
   },
   {
    "scan": 220,
@@ -171,6 +225,12 @@
    "by": "pe-pan"
   },
   {
+   "scan": 330,
+   "type": "O",
+   "year": 1783,
+   "by": "schranka"
+  },
+  {
    "scan": 410,
    "type": "N",
    "year": 1774,
@@ -182,6 +242,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
   }
  ]
 }
