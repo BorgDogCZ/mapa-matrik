@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9099",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9099",
+ "signature": "Zdice 05",
+ "parish": "Zdice",
+ "records": {
+  "N": "1824–1839"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1826,
+   "by": "schranka"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1828,
+   "by": "schranka"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1831,
+   "by": "schranka"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1832,
+   "by": "schranka"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1833,
+   "by": "schranka"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1835,
+   "by": "schranka"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1837,
+   "by": "schranka"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1838,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "9100",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/9100",
+ "signature": "Zdice 06",
+ "parish": "Zdice",
+ "records": {
+  "N": "1840–1855"
+ },
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1846,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-19"
+  }
+ ]
+}
