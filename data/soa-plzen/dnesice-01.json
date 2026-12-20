@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dnesice-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/dnesice-01",
+ "signature": "Dnešice 01",
+ "parish": "Dnešice",
+ "records": {
+  "N": "1685–1735",
+  "O": "1685–1735",
+  "Z": "1685–1735"
+ },
+ "places": [
+  "Černotín",
+  "Dnešice",
+  "Horušany",
+  "Lažany",
+  "Oplot",
+  "Přestavlky",
+  "Soběkury"
+ ],
+ "place_codes": {
+  "Černotín": 26778,
+  "Dnešice": 26786,
+  "Horušany": 151599,
+  "Lažany": 26794,
+  "Oplot": 26808,
+  "Přestavlky": 26816,
+  "Soběkury": 151602
+ },
+ "district": "Plzeň-jih",
+ "scans": 247,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1729,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1730,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1729,
+   "months": "VI",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

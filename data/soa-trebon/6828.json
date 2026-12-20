@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 161,
+   "type": "O",
+   "year": 1906,
+   "months": "IV",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 172,
    "type": "O",
    "year": 1908,
@@ -22,6 +29,10 @@
   {
    "by": "jindraj",
    "date": "2026-12-14"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
   }
  ]
 }

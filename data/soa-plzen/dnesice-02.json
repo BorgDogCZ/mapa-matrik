@@ -72,12 +72,44 @@
    "year": 1752,
    "months": "I–IV",
    "by": "pe-pan"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1756,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1766,
+   "months": "VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1768,
+   "months": "IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1755,
+   "months": "X",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
   }
  ]
 }

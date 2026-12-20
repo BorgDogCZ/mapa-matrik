@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-04",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-04",
+ "signature": "Přeštice 04",
+ "parish": "Přeštice",
+ "records": {
+  "O": "1756–1784"
+ },
+ "places": [
+  "Dlouhá Louka",
+  "Kucíny",
+  "Lužany",
+  "Přeštice",
+  "Příchovice",
+  "Řenče",
+  "Skočice",
+  "Žerovice"
+ ],
+ "place_codes": {
+  "Dlouhá Louka": 89176,
+  "Kucíny": 135933,
+  "Lužany": 89184,
+  "Přeštice": 406473,
+  "Příchovice": 135941,
+  "Řenče": 145106,
+  "Skočice": 148326,
+  "Žerovice": 196631
+ },
+ "district": "Plzeň-jih",
+ "scans": 86,
+ "points": [
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1767,
+   "months": "X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1775,
+   "months": "XI",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

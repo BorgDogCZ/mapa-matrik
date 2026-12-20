@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-62",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-62",
+ "signature": "Přeštice 62",
+ "parish": "Přeštice",
+ "records": {
+  "N": "1868–1924",
+  "O": "1868–1924",
+  "Z": "1868–1924",
+  "iN": "1868–1924",
+  "iO": "1868–1924",
+  "iZ": "1868–1924"
+ },
+ "places": [
+  "Skočice"
+ ],
+ "place_codes": {
+  "Skočice": 148326
+ },
+ "district": "Plzeň-jih",
+ "scans": 445,
+ "points": [
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1876,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1901,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1877,
+   "months": "X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1893,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1902,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 351,
+   "type": "Z",
+   "year": 1884,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 351,
+   "type": "Z",
+   "year": 1883,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 355,
+   "type": "Z",
+   "year": 1886,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

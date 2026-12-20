@@ -31,11 +31,25 @@
    "by": "schranka"
   },
   {
+   "scan": 148,
+   "type": "N",
+   "year": 1742,
+   "months": "IV",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 185,
    "type": "N",
    "year": 1748,
    "months": "III",
    "by": "pe-pan"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1749,
+   "months": "I",
+   "by": "BorgDogCZ"
   },
   {
    "scan": 336,
@@ -48,6 +62,27 @@
    "type": "O",
    "year": 1751,
    "by": "pe-pan"
+  },
+  {
+   "scan": 394,
+   "type": "Z",
+   "year": 1725,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 423,
+   "type": "Z",
+   "year": 1733,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 434,
+   "type": "Z",
+   "year": 1737,
+   "months": "IX",
+   "by": "BorgDogCZ"
   },
   {
    "scan": 444,
@@ -64,6 +99,10 @@
   {
    "by": "schranka",
    "date": "2026-11-16"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
   }
  ]
 }

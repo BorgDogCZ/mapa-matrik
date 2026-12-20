@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6815",
+ "url": "https://digi.ceskearchivy.cz/6815",
+ "signature": "Putim 01",
+ "parish": "Putim",
+ "records": {
+  "N": "1754–1784",
+  "O": "1754–1777",
+  "Z": "1754–1777"
+ },
+ "places": [
+  "Hradiště",
+  "Nový Dvůr",
+  "Putim",
+  "Smrkovice"
+ ],
+ "place_codes": {
+  "Hradiště": 120901,
+  "Nový Dvůr": 147222,
+  "Putim": 136972,
+  "Smrkovice": 151238
+ },
+ "district": "Písek",
+ "language": "latina",
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1765,
+   "months": "II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1771,
+   "months": "II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1772,
+   "months": "X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1773,
+   "months": "VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1773,
+   "months": "VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1775,
+   "months": "II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1775,
+   "months": "XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1776,
+   "months": "IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1777,
+   "months": "VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1759,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1777,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1761,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11341",
+ "url": "https://digi.ceskearchivy.cz/11341",
+ "signature": "Putim 14A",
+ "parish": "Putim",
+ "records": {
+  "O": "1913–1931"
+ },
+ "places": [
+  "Hradiště",
+  "Nový Dvůr",
+  "Putim",
+  "Smrkovice"
+ ],
+ "place_codes": {
+  "Hradiště": 120901,
+  "Nový Dvůr": 147222,
+  "Putim": 136972,
+  "Smrkovice": 151238
+ },
+ "district": "Písek",
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1920,
+   "months": "IV",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

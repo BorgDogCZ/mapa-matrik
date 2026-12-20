@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vreskovice-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/vreskovice-11",
+ "signature": "Vřeskovice 11",
+ "parish": "Vřeskovice",
+ "records": {
+  "N": "1784–1849",
+  "O": "1785–1849",
+  "Z": "1784–1849"
+ },
+ "district": "Klatovy",
+ "scans": 234,
+ "points": [
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1847,
+   "months": "XI",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "vreskovice-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/vreskovice-16",
+ "signature": "Vřeskovice 16",
+ "parish": "Vřeskovice",
+ "records": {
+  "N": "1784–1876",
+  "O": "1784–1876",
+  "Z": "1784–1876"
+ },
+ "places": [
+  "Bířkov",
+  "Lhovice"
+ ],
+ "place_codes": {
+  "Bířkov": 75825,
+  "Lhovice": 164593
+ },
+ "district": "Klatovy",
+ "scans": 216,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1826,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1858,
+   "months": "I",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

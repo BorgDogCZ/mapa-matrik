@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "merklin-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/merklin-21",
+ "signature": "Merklín 21",
+ "parish": "Merklín",
+ "records": {
+  "N": "1836–1853",
+  "O": "1836–1853",
+  "Z": "1836–1853"
+ },
+ "places": [
+  "Otěšice",
+  "Bolkov",
+  "Újezdec",
+  "Lhota"
+ ],
+ "place_codes": {
+  "Otěšice": 116475,
+  "Bolkov": 141887,
+  "Újezdec": 136611,
+  "Lhota": 93181
+ },
+ "district": "Plzeň-jih",
+ "scans": 130,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1836,
+   "months": "VII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

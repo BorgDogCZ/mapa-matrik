@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-60",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-60",
+ "signature": "Přeštice 60",
+ "parish": "Přeštice",
+ "records": {
+  "N": "1868–1924",
+  "O": "1868–1924",
+  "Z": "1868–1924",
+  "iN": "1868–1924",
+  "iO": "1868–1924",
+  "iZ": "1868–1924"
+ },
+ "places": [
+  "Lužany"
+ ],
+ "place_codes": {
+  "Lužany": 89184
+ },
+ "district": "Plzeň-jih",
+ "scans": 344,
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1868,
+   "months": "I",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-31",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-31",
+ "signature": "Přeštice 31",
+ "parish": "Přeštice",
+ "records": {
+  "N": "1836–1867",
+  "O": "1836–1867",
+  "Z": "1836–1867",
+  "iN": "1836–1867",
+  "iO": "1836–1867",
+  "iZ": "1836–1867"
+ },
+ "places": [
+  "Dlouhá Louka",
+  "Kucíny",
+  "Lužany",
+  "Přeštice",
+  "Příchovice",
+  "Řenče",
+  "Skočice",
+  "Žerovice"
+ ],
+ "place_codes": {
+  "Dlouhá Louka": 89176,
+  "Kucíny": 135933,
+  "Lužany": 89184,
+  "Přeštice": 406473,
+  "Příchovice": 135941,
+  "Řenče": 145106,
+  "Skočice": 148326,
+  "Žerovice": 196631
+ },
+ "district": "Plzeň-jih",
+ "scans": 192,
+ "points": [
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1841,
+   "months": "X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1849,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1850,
+   "months": "III–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1856,
+   "months": "IX",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}
