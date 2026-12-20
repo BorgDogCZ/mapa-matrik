@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "svihov-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/svihov-12",
+ "signature": "Švihov 12",
+ "parish": "Švihov",
+ "records": {
+  "N": "1784–1897",
+  "O": "1786–1897",
+  "Z": "1784–1897"
+ },
+ "places": [
+  "Kokšín"
+ ],
+ "place_codes": {
+  "Kokšín": 164585
+ },
+ "district": "Klatovy",
+ "scans": 177,
+ "points": [
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1808,
+   "months": "X",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

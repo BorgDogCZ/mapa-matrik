@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6816",
+ "url": "https://digi.ceskearchivy.cz/6816",
+ "signature": "Putim 02",
+ "parish": "Putim",
+ "records": {
+  "N": "1778–1784"
+ },
+ "places": [
+  "Putim",
+  "Smrkovice",
+  "Semice",
+  "Hradiště"
+ ],
+ "place_codes": {
+  "Putim": 136972,
+  "Smrkovice": 151238,
+  "Semice": 147231,
+  "Hradiště": 120901
+ },
+ "district": "Písek",
+ "language": "latina",
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1778,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1780,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1782,
+   "months": "VI",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

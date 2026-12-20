@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6827",
+ "url": "https://digi.ceskearchivy.cz/6827",
+ "signature": "Putim 13",
+ "parish": "Putim",
+ "records": {
+  "O": "1864–1876"
+ },
+ "places": [
+  "Hradiště",
+  "Nový Dvůr",
+  "Putim",
+  "Smrkovice"
+ ],
+ "place_codes": {
+  "Hradiště": 120901,
+  "Nový Dvůr": 147222,
+  "Putim": 136972,
+  "Smrkovice": 151238
+ },
+ "district": "Písek",
+ "points": [
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1866,
+   "months": "II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1869,
+   "months": "XI",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

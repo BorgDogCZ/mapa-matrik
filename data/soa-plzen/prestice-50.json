@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-50",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-50",
+ "signature": "Přeštice 50",
+ "parish": "Přeštice",
+ "records": {
+  "N": "1836–1873",
+  "O": "1836–1872",
+  "Z": "1836–1872",
+  "iN": "1836–1873",
+  "iO": "1836–1873",
+  "iZ": "1836–1873"
+ },
+ "places": [
+  "Dlouhá Louka",
+  "Kucíny",
+  "Lužany",
+  "Přeštice",
+  "Příchovice",
+  "Řenče",
+  "Skočice",
+  "Žerovice"
+ ],
+ "place_codes": {
+  "Dlouhá Louka": 89176,
+  "Kucíny": 135933,
+  "Lužany": 89184,
+  "Přeštice": 406473,
+  "Příchovice": 135941,
+  "Řenče": 145106,
+  "Skočice": 148326,
+  "Žerovice": 196631
+ },
+ "district": "Plzeň-jih",
+ "scans": 156,
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1836,
+   "months": "V",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}

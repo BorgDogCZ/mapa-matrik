@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-08",
+ "signature": "Přeštice 08",
+ "parish": "Přeštice",
+ "records": {
+  "N": "1785–1799",
+  "O": "1785–1799",
+  "Z": "1785–1799"
+ },
+ "places": [
+  "Skočice",
+  "Dlouhá Louka"
+ ],
+ "place_codes": {
+  "Skočice": 148326,
+  "Dlouhá Louka": 89176
+ },
+ "district": "Plzeň-jih",
+ "scans": 63,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1797,
+   "months": "X",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-20"
+  }
+ ]
+}
