@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3032",
+ "url": "https://digi.ceskearchivy.cz/3032",
+ "signature": "Čížová 08",
+ "parish": "Čížová",
+ "records": {
+  "N": "1836–1851"
+ },
+ "places": [
+  "Borečnice",
+  "Bošovice",
+  "Brloh",
+  "Čisadlovice",
+  "Čížová",
+  "Dědovice",
+  "Dubí Hora",
+  "Dudiny",
+  "Chlaponice",
+  "Jistec",
+  "Krašovice",
+  "Křešice",
+  "Mladotice",
+  "Mlaky",
+  "Nedílná",
+  "Nová Hospoda",
+  "Nová Ves",
+  "Nová Vráž",
+  "Ovčín",
+  "Pamětice",
+  "Předotice",
+  "Smetiprach",
+  "Šamonice",
+  "Tasnov",
+  "Třebkov",
+  "Vadkovice",
+  "Vráž",
+  "Zlivice"
+ ],
+ "place_codes": {
+  "Borečnice": 24155,
+  "Bošovice": 24163,
+  "Brloh": 32409,
+  "Čížová": 24171,
+  "Dědovice": 116122,
+  "Dubí Hora": 32433,
+  "Chlaponice": 32441,
+  "Jistec": 404781,
+  "Krašovice": 24180,
+  "Křešice": 124419,
+  "Mladotice": 32450,
+  "Nová Ves": 24198,
+  "Nová Vráž": 185728,
+  "Pamětice": 32476,
+  "Předotice": 198099,
+  "Šamonice": 124451,
+  "Třebkov": 124460,
+  "Vadkovice": 124478,
+  "Zlivice": 24201
+ },
+ "district": "Písek",
+ "points": [
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1842,
+   "months": "IV",
+   "page": "fol. 117",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1842,
+   "months": "V",
+   "page": "fol. 118",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-21"
+  }
+ ]
+}

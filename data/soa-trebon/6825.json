@@ -16,12 +16,37 @@
    "year": 1820,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1829,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1831,
+   "months": "IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1839,
+   "months": "I",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-21"
   }
  ]
 }

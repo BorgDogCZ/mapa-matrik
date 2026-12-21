@@ -1,0 +1,130 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7812",
+ "url": "https://digi.ceskearchivy.cz/7812",
+ "signature": "Štěkeň 05",
+ "parish": "Štěkeň",
+ "records": {
+  "N": "1791–1811"
+ },
+ "places": [
+  "Brusy",
+  "Čejetice",
+  "Kbelnice",
+  "Přeborovice",
+  "Přešťovice",
+  "Rovná",
+  "Řepice",
+  "Slaník",
+  "Slatina",
+  "Štěkeň",
+  "Vítkov"
+ ],
+ "place_codes": {
+  "Brusy": 13374,
+  "Čejetice": 18953,
+  "Kbelnice": 64629,
+  "Přešťovice": 135267,
+  "Rovná": 142115,
+  "Řepice": 142123,
+  "Slaník": 135275,
+  "Štěkeň": 163295,
+  "Vítkov": 163309
+ },
+ "district": "Strakonice",
+ "scans": 194,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1791,
+   "page": "1",
+   "place": "Štěkeň",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1796,
+   "place": "Štěkeň",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1802,
+   "year_to": 1803,
+   "months": "XI–III",
+   "place": "Štěkeň",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1803,
+   "months": "III–X",
+   "place": "Štěkeň",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1803,
+   "year_to": 1804,
+   "months": "XI–II",
+   "place": "Štěkeň",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1804,
+   "months": "II–VIII",
+   "place": "Štěkeň",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1804,
+   "months": "VIII–XII",
+   "place": "Štěkeň",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1804,
+   "year_to": 1805,
+   "months": "XII–III",
+   "place": "Štěkeň",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1806,
+   "months": "I–III",
+   "place": "Štěkeň",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1806,
+   "months": "IV–VIII",
+   "place": "Štěkeň",
+   "note": "konec oddílu Štěkeň v této knize, pokračuje v nové knize (Štěkeň 06)",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-21"
+  }
+ ]
+}

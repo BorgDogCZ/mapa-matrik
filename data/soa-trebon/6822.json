@@ -29,6 +29,20 @@
    "year": 1883,
    "months": "XI",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1885,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 415,
+   "type": "N",
+   "year": 1906,
+   "months": "I",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
@@ -39,6 +53,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-21"
   }
  ]
 }
