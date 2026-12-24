@@ -11,11 +11,56 @@
  },
  "points": [
   {
+   "scan": 150,
+   "type": "N",
+   "year": 1749,
+   "months": "IX–X",
+   "page": "302",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1750,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1752,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 169,
    "type": "N",
    "year": 1752,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1752,
+   "months": "IX–X",
+   "page": "348",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1752,
+   "months": "X–XI",
+   "by": "BorgDogCZ"
   },
   {
    "scan": 187,
@@ -54,6 +99,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
   }
  ]
 }

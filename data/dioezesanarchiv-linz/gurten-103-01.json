@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "gurten-103-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/gurten/103%252F01/",
+ "signature": "Gurten – Taufregister 01, 103/01",
+ "parish": "Gurten",
+ "records": {
+  "iN": "1743–1783"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "iN",
+   "letters": "B",
+   "year": 1745,
+   "year_to": 1774,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "letters": "B",
+   "year": 1780,
+   "year_to": 1799,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 9,
+   "type": "iN",
+   "letters": "D",
+   "year": 1743,
+   "year_to": 1753,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 73,
+   "type": "iN",
+   "letters": "P",
+   "year": 1743,
+   "year_to": 1749,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 74,
+   "type": "iN",
+   "letters": "P",
+   "year": 1749,
+   "year_to": 1754,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 75,
+   "type": "iN",
+   "letters": "P",
+   "year": 1755,
+   "year_to": 1760,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

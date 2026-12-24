@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "mehrnbach-301-02",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/mehrnbach/301%252F02/",
+ "signature": "Mehrnbach – Sterbebuch 02 (II), 301/02",
+ "parish": "Mehrnbach",
+ "records": {
+  "Z": "1751–1784"
+ },
+ "scans": 214,
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1751,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1751,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1753,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1754,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1755,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1756,
+   "months": "I–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1757,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1758,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1759,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1759,
+   "year_to": 1760,
+   "months": "XI–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1760,
+   "year_to": 1761,
+   "months": "X–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "XII–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1763,
+   "months": "I–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1764,
+   "months": "I–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1764,
+   "months": "VII–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1775,
+   "months": "IX–X",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

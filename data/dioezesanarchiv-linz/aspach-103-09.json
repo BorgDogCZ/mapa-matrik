@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "aspach-103-09",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/aspach-im-innkreis/103%252F09/",
+ "signature": "Aspach im Innkreis – Taufregister 09, 103/09",
+ "parish": "Aspach im Innkreis",
+ "records": {
+  "iN": "1728–1751"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "iN",
+   "letters": "B",
+   "year": 1729,
+   "year_to": 1747,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 7,
+   "type": "iN",
+   "letters": "B",
+   "year": 1747,
+   "year_to": 1750,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "letters": "P",
+   "year": 1730,
+   "year_to": 1737,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "letters": "P",
+   "year": 1737,
+   "year_to": 1749,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "letters": "P",
+   "year": 1729,
+   "year_to": 1734,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "letters": "P",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

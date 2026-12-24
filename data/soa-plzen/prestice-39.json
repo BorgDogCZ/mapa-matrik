@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-39",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-39",
+ "signature": "Přeštice 39",
+ "parish": "Přeštice",
+ "records": {
+  "iN": "1675–1799",
+  "iO": "1675–1799",
+  "iZ": "1675–1799"
+ },
+ "places": [
+  "Dlouhá Louka",
+  "Kucíny",
+  "Lužany",
+  "Přeštice",
+  "Příchovice",
+  "Řenče",
+  "Skočice",
+  "Žerovice"
+ ],
+ "place_codes": {
+  "Dlouhá Louka": 89176,
+  "Kucíny": 135933,
+  "Lužany": 89184,
+  "Přeštice": 406473,
+  "Příchovice": 135941,
+  "Řenče": 145106,
+  "Skočice": 148326,
+  "Žerovice": 196631
+ },
+ "district": "Plzeň-jih",
+ "notes": [
+  "Řazeno podle počátečního písmene, uvnitř podle vsí a období; starší období bývá až na konci oddílu vsi."
+ ],
+ "points": [
+  {
+   "scan": 72,
+   "letters": "K",
+   "place": "Lužany",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 76,
+   "letters": "K",
+   "place": "Skočice",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 79,
+   "letters": "K",
+   "place": "Řenče",
+   "year": 1675,
+   "year_to": 1722,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 80,
+   "letters": "K",
+   "place": "Příchovice",
+   "year": 1675,
+   "year_to": 1722,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 81,
+   "letters": "K",
+   "place": "Lužany",
+   "year": 1675,
+   "year_to": 1722,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 117,
+   "letters": "P",
+   "place": "Lužany",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 121,
+   "letters": "P",
+   "place": "Žerovice",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 122,
+   "letters": "P",
+   "place": "Skočice",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 124,
+   "letters": "P",
+   "place": "Lužany",
+   "year": 1675,
+   "year_to": 1722,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 140,
+   "letters": "S",
+   "place": "Žerovice",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 141,
+   "letters": "S",
+   "place": "Skočice",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

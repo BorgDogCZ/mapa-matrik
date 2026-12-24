@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "2020",
+ "url": "https://digi.ceskearchivy.cz/2020",
+ "signature": "Bavorov 06",
+ "parish": "Bavorov",
+ "records": {
+  "N": "1744–1785"
+ },
+ "places": [
+  "Bavorov"
+ ],
+ "place_codes": {
+  "Bavorov": 1171
+ },
+ "district": "Strakonice",
+ "order": "chronological",
+ "language": "latina",
+ "points": [
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1776,
+   "months": "V–IX",
+   "page": "328",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "IX–I",
+   "page": "330",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "XII–VIII",
+   "page": "340",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "IX–III",
+   "page": "342",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1782,
+   "months": "II–VII",
+   "page": "350",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

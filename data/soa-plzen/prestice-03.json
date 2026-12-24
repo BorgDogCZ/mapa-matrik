@@ -41,6 +41,13 @@
    "by": "mpeterka"
   },
   {
+   "scan": 97,
+   "type": "N",
+   "year": 1768,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 106,
    "type": "N",
    "year": 1769,
@@ -88,6 +95,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
   }
  ]
 }

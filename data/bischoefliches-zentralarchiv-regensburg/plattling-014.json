@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "bischoefliches-zentralarchiv-regensburg",
+ "portal": "matricula",
+ "portal_id": "plattling-014",
+ "url": "https://data.matricula-online.eu/de/deutschland/regensburg/plattling/Plattling014/",
+ "signature": "Plattling – Plattling014",
+ "parish": "Plattling",
+ "records": {
+  "iN": "1674–1867"
+ },
+ "points": [
+  {
+   "scan": 89,
+   "type": "iN",
+   "letters": "B",
+   "year": 1721,
+   "year_to": 1778,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 93,
+   "type": "iN",
+   "letters": "E",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 106,
+   "type": "iN",
+   "letters": "K",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 114,
+   "type": "iN",
+   "letters": "O",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 117,
+   "type": "iN",
+   "letters": "P",
+   "year": 1733,
+   "year_to": 1766,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

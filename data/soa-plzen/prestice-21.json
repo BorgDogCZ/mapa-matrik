@@ -38,10 +38,59 @@
  "scans": 162,
  "points": [
   {
+   "scan": 13,
+   "type": "O",
+   "year": 1817,
+   "months": "XI",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 17,
    "type": "O",
    "year": 1827,
    "months": "VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1800,
+   "months": "VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1803,
+   "months": "X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1804,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1809,
+   "months": "II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1811,
+   "months": "VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1811,
+   "months": "I",
    "by": "BorgDogCZ"
   }
  ],
@@ -53,6 +102,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
   }
  ]
 }

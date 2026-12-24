@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "mehrnbach-103-03",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/mehrnbach/103%252F03/",
+ "signature": "Mehrnbach – Taufregister 03, 103/03",
+ "parish": "Mehrnbach",
+ "records": {
+  "iN": "1737–1803"
+ },
+ "scans": 177,
+ "points": [
+  {
+   "scan": 6,
+   "type": "iN",
+   "letters": "A",
+   "year": 1771,
+   "year_to": 1787,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "letters": "B",
+   "year": 1799,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "letters": "B",
+   "year": 1737,
+   "year_to": 1781,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 95,
+   "type": "iN",
+   "letters": "P",
+   "year": 1803,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 101,
+   "type": "iN",
+   "letters": "P",
+   "year": 1776,
+   "year_to": 1778,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 103,
+   "type": "iN",
+   "letters": "P",
+   "year": 1771,
+   "year_to": 1774,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 110,
+   "type": "iN",
+   "letters": "P",
+   "year": 1755,
+   "year_to": 1757,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 112,
+   "type": "iN",
+   "letters": "P",
+   "year": 1750,
+   "year_to": 1753,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 113,
+   "type": "iN",
+   "letters": "P",
+   "year": 1748,
+   "year_to": 1750,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 115,
+   "type": "iN",
+   "letters": "P",
+   "year": 1743,
+   "year_to": 1746,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

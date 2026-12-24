@@ -33,6 +33,20 @@
  "scans": 86,
  "points": [
   {
+   "scan": 35,
+   "type": "O",
+   "year": 1765,
+   "months": "X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1766,
+   "months": "IX",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 39,
    "type": "O",
    "year": 1767,
@@ -55,6 +69,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
   }
  ]
 }

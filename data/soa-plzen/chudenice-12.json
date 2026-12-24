@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chudenice-12",
+ "url": "https://www.portafontium.eu/register/soap-pn/chudenice-12",
+ "signature": "Chudenice 12",
+ "parish": "Chudenice",
+ "records": {
+  "N": "1784–1822",
+  "O": "1784–1822",
+  "Z": "1784–1822"
+ },
+ "places": [
+  "Přetín",
+  "Býšov"
+ ],
+ "place_codes": {
+  "Přetín": 75850,
+  "Býšov": 197921
+ },
+ "district": "Klatovy",
+ "scans": 67,
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1798,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1801,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1802,
+   "months": "I–VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1802,
+   "year_to": 1803,
+   "months": "VII–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1803,
+   "year_to": 1804,
+   "months": "V–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1792,
+   "months": "III",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "mettmach-101-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/mettmach/101%252F01/",
+ "signature": "Mettmach – Taufbuch 01 (1), 101/01",
+ "parish": "Mettmach",
+ "records": {
+  "N": "1734–1770"
+ },
+ "points": [
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1749,
+   "months": "VI–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1749,
+   "months": "VII–X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1749,
+   "months": "X–XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1750,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1750,
+   "months": "I–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1750,
+   "months": "IV–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1750,
+   "months": "VIII–IX",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

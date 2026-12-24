@@ -1,0 +1,157 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7813",
+ "url": "https://digi.ceskearchivy.cz/7813",
+ "signature": "Štěkeň 06",
+ "parish": "Štěkeň",
+ "records": {
+  "N": "1806–1829"
+ },
+ "places": [
+  "Brusy",
+  "Čejetice",
+  "Kbelnice",
+  "Přeborovice",
+  "Přešťovice",
+  "Rovná",
+  "Řepice",
+  "Slaník",
+  "Slatina",
+  "Štěkeň",
+  "Vítkov"
+ ],
+ "place_codes": {
+  "Brusy": 13374,
+  "Čejetice": 18953,
+  "Kbelnice": 64629,
+  "Přešťovice": 135267,
+  "Rovná": 142115,
+  "Řepice": 142123,
+  "Slaník": 135275,
+  "Štěkeň": 163295,
+  "Vítkov": 163309
+ },
+ "district": "Strakonice",
+ "scans": 318,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 120,
+   "type": "N",
+   "place": "Čejetice",
+   "year": 1824,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1811,
+   "year_to": 1812,
+   "months": "IX–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 228,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1812,
+   "months": "I–X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1812,
+   "year_to": 1813,
+   "months": "XI–VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1813,
+   "year_to": 1814,
+   "months": "XI–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1814,
+   "months": "II–VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 232,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1814,
+   "year_to": 1815,
+   "months": "VIII–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1815,
+   "year_to": 1816,
+   "months": "XI–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1816,
+   "months": "VI–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1816,
+   "year_to": 1817,
+   "months": "X–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 236,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1817,
+   "months": "VIII–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1817,
+   "year_to": 1818,
+   "months": "XII–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "place": "Rovná",
+   "year": 1823,
+   "months": "VII–XII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "hohenzell-103-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/hohenzell/103%252F01/",
+ "signature": "Hohenzell – Taufregister 01 (I), 103/01",
+ "parish": "Hohenzell",
+ "records": {
+  "iN": "1725–1862"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "iN",
+   "letters": "A",
+   "year": 1763,
+   "year_to": 1842,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "letters": "B",
+   "year": 1742,
+   "year_to": 1756,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 16,
+   "type": "iN",
+   "letters": "B",
+   "year": 1756,
+   "year_to": 1768,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 159,
+   "type": "iN",
+   "letters": "P",
+   "year": 1748,
+   "year_to": 1751,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 160,
+   "type": "iN",
+   "letters": "P",
+   "year": 1751,
+   "year_to": 1753,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 161,
+   "type": "iN",
+   "letters": "P",
+   "year": 1753,
+   "year_to": 1755,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 162,
+   "type": "iN",
+   "letters": "P",
+   "year": 1755,
+   "year_to": 1758,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 163,
+   "type": "iN",
+   "letters": "P",
+   "year": 1758,
+   "year_to": 1760,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

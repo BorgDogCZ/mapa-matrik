@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12503",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12503",
+ "scan_url": "https://ebadatelna.soapraha.cz/d/12503/{scan}",
+ "signature": "Starý Rožmitál 07",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "Z": "1745–1778"
+ },
+ "district": "Příbram",
+ "scans": 179,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1771,
+   "months": "VIII",
+   "page": "214",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1772,
+   "months": "II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1772,
+   "months": "III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1772,
+   "months": "III–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1772,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1772,
+   "months": "VI–VII",
+   "page": "294",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1773,
+   "months": "I–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1773,
+   "months": "IX–XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1774,
+   "months": "IX–XI",
+   "page": "312",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005686816",
+ "url": "https://www.familysearch.org/search/film/005686816",
+ "signature": "FamilySearch DGS 005686816",
+ "parish": "Radomyšl",
+ "records": {
+  "N": "1824–1841"
+ },
+ "district": "Strakonice",
+ "order": "by_village",
+ "notes": [
+  "Radomyšl sv. 7a; originál SOA Třeboň. Snímek = číslo snímku ve filmu FamilySearch."
+ ],
+ "points": [
+  {
+   "scan": 41,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1824,
+   "year_to": 1825,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1825,
+   "year_to": 1826,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1827,
+   "year_to": 1828,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1828,
+   "months": "III–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1828,
+   "year_to": 1831,
+   "months": "X–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1831,
+   "months": "II–VII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

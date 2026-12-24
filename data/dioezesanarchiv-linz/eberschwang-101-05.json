@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "eberschwang-101-05",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/eberschwang/101%252F05/",
+ "signature": "Eberschwang – Taufbuch 05 (5), 101/05",
+ "parish": "Eberschwang",
+ "records": {
+  "N": "1725–1771"
+ },
+ "points": [
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1735,
+   "months": "VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 340,
+   "type": "N",
+   "year": 1749,
+   "months": "VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 343,
+   "type": "N",
+   "year": 1749,
+   "months": "IX–X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 345,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "XII–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 350,
+   "type": "N",
+   "year": 1750,
+   "months": "V–VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 357,
+   "type": "N",
+   "year": 1750,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

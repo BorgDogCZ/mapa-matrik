@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "aurolzmuenster-101-05",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/aurolzmuenster/101%252F05/",
+ "signature": "Aurolzmünster – Taufbuch 05 (Va), 101/05",
+ "parish": "Aurolzmünster",
+ "records": {
+  "N": "1735–1759",
+  "iN": "1735–1759"
+ },
+ "scans": 300,
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1735,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 257,
+   "type": "iN",
+   "letters": "B",
+   "year": 1744,
+   "year_to": 1758,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 282,
+   "type": "iN",
+   "letters": "P",
+   "year": 1746,
+   "year_to": 1752,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

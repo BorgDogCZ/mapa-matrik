@@ -18,6 +18,55 @@
    "by": "matriky-index"
   },
   {
+   "scan": 16,
+   "type": "Z",
+   "year": 1758,
+   "months": "VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1761,
+   "months": "VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1764,
+   "months": "IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1766,
+   "months": "IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1766,
+   "months": "VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1767,
+   "months": "IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1772,
+   "months": "III",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 103,
    "type": "Z",
    "year": 1776,
@@ -25,17 +74,35 @@
    "by": "matriky-index"
   },
   {
+   "scan": 103,
+   "type": "Z",
+   "year": 1776,
+   "months": "III",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 106,
    "type": "Z",
    "year": 1776,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1776,
+   "months": "VIII",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
   }
  ],
  "notes": [
