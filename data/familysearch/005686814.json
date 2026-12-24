@@ -1,0 +1,258 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005686814",
+ "url": "https://www.familysearch.org/search/film/005686814",
+ "signature": "FamilySearch DGS 005686814",
+ "parish": "Radomyšl",
+ "records": {
+  "N": "1806–1823"
+ },
+ "district": "Strakonice",
+ "order": "by_village",
+ "notes": [
+  "Radomyšl sv. 6; originál SOA Třeboň. Snímek = číslo snímku ve filmu FamilySearch."
+ ],
+ "points": [
+  {
+   "scan": 38,
+   "type": "N",
+   "place": "Domanice",
+   "year": 1806,
+   "year_to": 1808,
+   "months": "I–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "place": "Domanice",
+   "year": 1813,
+   "year_to": 1816,
+   "months": "XII–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "place": "Domanice",
+   "year": 1818,
+   "year_to": 1820,
+   "months": "X–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "place": "Domanice",
+   "year": 1820,
+   "year_to": 1821,
+   "months": "II–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "place": "Domanice",
+   "year": 1821,
+   "year_to": 1823,
+   "months": "VIII–X",
+   "note": "konec oddílu",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "place": "Velká Turná",
+   "year": 1806,
+   "year_to": 1807,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "place": "Velká Turná",
+   "year": 1807,
+   "year_to": 1809,
+   "months": "IX–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "place": "Velká Turná",
+   "year": 1809,
+   "year_to": 1810,
+   "months": "IV–VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "place": "Velká Turná",
+   "year": 1810,
+   "year_to": 1811,
+   "months": "VI–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "place": "Velká Turná",
+   "year": 1811,
+   "year_to": 1813,
+   "months": "XI–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "place": "Velká Turná",
+   "year": 1813,
+   "year_to": 1815,
+   "months": "IX–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "place": "Velká Turná",
+   "year": 1815,
+   "year_to": 1817,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1806,
+   "year_to": 1808,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1808,
+   "year_to": 1809,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1810,
+   "year_to": 1811,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1811,
+   "year_to": 1813,
+   "months": "VIII–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1813,
+   "year_to": 1815,
+   "months": "X–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1815,
+   "year_to": 1817,
+   "months": "IV–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1817,
+   "year_to": 1819,
+   "months": "XI–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1819,
+   "year_to": 1821,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "place": "Malá Turná",
+   "year": 1821,
+   "year_to": 1823,
+   "note": "konec oddílu",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "place": "Osek",
+   "year": 1806,
+   "year_to": 1808,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "place": "Osek",
+   "year": 1810,
+   "year_to": 1811,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "place": "Osek",
+   "year": 1811,
+   "year_to": 1812,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "place": "Osek",
+   "year": 1812,
+   "year_to": 1813,
+   "months": "XII–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "place": "Osek",
+   "year": 1814,
+   "year_to": 1815,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "place": "Osek",
+   "year": 1815,
+   "year_to": 1816,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

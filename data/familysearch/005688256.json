@@ -1,0 +1,131 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005688256",
+ "url": "https://www.familysearch.org/search/film/005688256",
+ "signature": "FamilySearch DGS 005688256",
+ "parish": "Radomyšl",
+ "records": {
+  "Z": "1806–1838"
+ },
+ "district": "Strakonice",
+ "order": "by_village",
+ "notes": [
+  "Radomyšl sv. 22; originál SOA Třeboň. Snímek = číslo snímku ve filmu FamilySearch."
+ ],
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "place": "Domanice",
+   "year": 1812,
+   "year_to": 1818,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "place": "Domanice",
+   "year": 1818,
+   "year_to": 1827,
+   "months": "XI–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "place": "Domanice",
+   "year": 1827,
+   "year_to": 1832,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "place": "Domanice",
+   "year": 1833,
+   "year_to": 1836,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "place": "Domanice",
+   "year": 1836,
+   "year_to": 1838,
+   "note": "konec oddílu",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "place": "Velká Turná",
+   "year": 1817,
+   "year_to": 1819,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1806,
+   "year_to": 1810,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1810,
+   "year_to": 1814,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1815,
+   "year_to": 1824,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1824,
+   "year_to": 1829,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1830,
+   "year_to": 1834,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1835,
+   "year_to": 1837,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1837,
+   "year_to": 1838,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -13,6 +13,21 @@
  },
  "points": [
   {
+   "scan": 10,
+   "type": "N",
+   "year": 1722,
+   "months": "X–XII",
+   "page": "14",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1723,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 19,
    "type": "N",
    "year": 1724,
@@ -25,16 +40,51 @@
    "by": "schranka"
   },
   {
+   "scan": 43,
+   "type": "N",
+   "year": 1727,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1729,
+   "months": "IX",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 65,
    "type": "N",
    "year": 1730,
    "by": "schranka"
   },
   {
+   "scan": 73,
+   "type": "N",
+   "year": 1731,
+   "months": "VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1741,
+   "months": "IV",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 148,
    "type": "N",
    "year": 1742,
    "months": "IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1747,
+   "months": "II",
    "by": "BorgDogCZ"
   },
   {
@@ -52,10 +102,24 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 320,
+   "type": "O",
+   "year": 1738,
+   "months": "IX",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 336,
    "type": "O",
    "year": 1744,
    "by": "pe-pan"
+  },
+  {
+   "scan": 336,
+   "type": "O",
+   "year": 1745,
+   "months": "I",
+   "by": "BorgDogCZ"
   },
   {
    "scan": 354,
@@ -64,10 +128,32 @@
    "by": "pe-pan"
   },
   {
+   "scan": 370,
+   "type": "N",
+   "year": 1755,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 385,
+   "type": "Z",
+   "year": 1723,
+   "months": "II–VII",
+   "page": "706",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 394,
    "type": "Z",
    "year": 1725,
    "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 408,
+   "type": "Z",
+   "year": 1729,
+   "months": "IV",
    "by": "BorgDogCZ"
   },
   {
@@ -82,6 +168,13 @@
    "type": "Z",
    "year": 1737,
    "months": "IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 443,
+   "type": "Z",
+   "year": 1740,
+   "months": "IV",
    "by": "BorgDogCZ"
   },
   {
@@ -103,6 +196,10 @@
   {
    "by": "BorgDogCZ",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
   }
  ]
 }

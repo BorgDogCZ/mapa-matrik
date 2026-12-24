@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "mehrnbach-201-03",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/mehrnbach/201%252F03/",
+ "signature": "Mehrnbach – Trauungsbuch 03 (III), 201/03",
+ "parish": "Mehrnbach",
+ "records": {
+  "O": "1736–1784"
+ },
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1740,
+   "months": "VI–VIII",
+   "page": "40",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1743,
+   "months": "IX–X",
+   "page": "68",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

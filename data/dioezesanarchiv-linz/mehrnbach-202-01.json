@@ -1,0 +1,134 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "mehrnbach-202-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/mehrnbach/202%252F01/",
+ "signature": "Mehrnbach – Trauungsregister 01, 202/01",
+ "parish": "Mehrnbach",
+ "records": {
+  "iO": "1672–1858"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "iO",
+   "letters": "A",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 17,
+   "type": "iO",
+   "letters": "B",
+   "year": 1733,
+   "year_to": 1799,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "letters": "B",
+   "year": 1799,
+   "year_to": 1810,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 121,
+   "type": "iO",
+   "letters": "P",
+   "year": 1686,
+   "year_to": 1692,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 123,
+   "type": "iO",
+   "letters": "P",
+   "year": 1700,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 133,
+   "type": "iO",
+   "letters": "P",
+   "year": 1747,
+   "year_to": 1749,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 136,
+   "type": "iO",
+   "letters": "P",
+   "year": 1761,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 137,
+   "type": "iO",
+   "letters": "P",
+   "year": 1762,
+   "year_to": 1765,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 138,
+   "type": "iO",
+   "letters": "P",
+   "year": 1766,
+   "year_to": 1770,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 139,
+   "type": "iO",
+   "letters": "P",
+   "year": 1771,
+   "year_to": 1775,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 140,
+   "type": "iO",
+   "letters": "P",
+   "year": 1775,
+   "year_to": 1780,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 141,
+   "type": "iO",
+   "letters": "P",
+   "year": 1781,
+   "year_to": 1785,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 142,
+   "type": "iO",
+   "letters": "P",
+   "year": 1785,
+   "year_to": 1798,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 143,
+   "type": "iO",
+   "letters": "P",
+   "year": 1798,
+   "year_to": 1830,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

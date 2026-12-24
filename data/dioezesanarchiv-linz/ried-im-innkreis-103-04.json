@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "ried-im-innkreis-103-04",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/ried-im-innkreis/103%252F04/",
+ "signature": "Ried im Innkreis – Taufregister 04 (3), 103/04",
+ "parish": "Ried im Innkreis",
+ "records": {
+  "iN": "1712–1783"
+ },
+ "scans": 187,
+ "points": [
+  {
+   "scan": 5,
+   "type": "iN",
+   "letters": "A",
+   "year": 1734,
+   "year_to": 1740,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "letters": "A–B",
+   "year": 1713,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "letters": "B",
+   "year": 1714,
+   "year_to": 1770,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 15,
+   "type": "iN",
+   "letters": "C",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "letters": "D",
+   "year": 1716,
+   "year_to": 1724,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 100,
+   "type": "iN",
+   "letters": "M",
+   "year": 1757,
+   "year_to": 1764,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 113,
+   "type": "iN",
+   "letters": "P",
+   "year": 1715,
+   "year_to": 1717,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 116,
+   "type": "iN",
+   "letters": "P",
+   "year": 1723,
+   "year_to": 1726,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 124,
+   "type": "iN",
+   "letters": "P",
+   "year": 1744,
+   "year_to": 1747,
+   "months": "VIII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 125,
+   "type": "iN",
+   "letters": "P",
+   "year": 1747,
+   "year_to": 1749,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 126,
+   "type": "iN",
+   "letters": "P",
+   "year": 1749,
+   "year_to": 1751,
+   "months": "III–VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 127,
+   "type": "iN",
+   "letters": "P",
+   "year": 1751,
+   "year_to": 1754,
+   "months": "X–V",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

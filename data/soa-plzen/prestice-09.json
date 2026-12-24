@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "prestice-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/prestice-09",
+ "signature": "Přeštice 09",
+ "parish": "Přeštice",
+ "records": {
+  "N": "1785–1797",
+  "O": "1785–1797",
+  "Z": "1785–1797"
+ },
+ "places": [
+  "Lužany"
+ ],
+ "place_codes": {
+  "Lužany": 89184
+ },
+ "district": "Plzeň-jih",
+ "scans": 46,
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1789,
+   "months": "II",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

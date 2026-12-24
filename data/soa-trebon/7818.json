@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7818",
+ "url": "https://digi.ceskearchivy.cz/7818",
+ "signature": "Štěkeň 11",
+ "parish": "Štěkeň",
+ "records": {
+  "O": "1791–1811"
+ },
+ "places": [
+  "Brusy",
+  "Čejetice",
+  "Kbelnice",
+  "Přeborovice",
+  "Přešťovice",
+  "Rovná",
+  "Řepice",
+  "Slaník",
+  "Slatina",
+  "Štěkeň",
+  "Vítkov"
+ ],
+ "place_codes": {
+  "Brusy": 13374,
+  "Čejetice": 18953,
+  "Kbelnice": 64629,
+  "Přešťovice": 135267,
+  "Rovná": 142115,
+  "Řepice": 142123,
+  "Slaník": 135275,
+  "Štěkeň": 163295,
+  "Vítkov": 163309
+ },
+ "district": "Strakonice",
+ "scans": 60,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1792,
+   "months": "II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "place": "Rovná",
+   "year": 1791,
+   "months": "IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "place": "Rovná",
+   "year": 1795,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "place": "Rovná",
+   "year": 1802,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "place": "Rovná",
+   "year": 1803,
+   "year_to": 1807,
+   "months": "XI–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "place": "Rovná",
+   "year": 1807,
+   "year_to": 1809,
+   "months": "II–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "place": "Rovná",
+   "year": 1810,
+   "year_to": 1811,
+   "months": "V–XI",
+   "note": "konec oddílu",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

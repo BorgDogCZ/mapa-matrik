@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kolovec-16",
+ "url": "https://www.portafontium.eu/register/soap-pn/kolovec-16",
+ "signature": "Koloveč 16",
+ "parish": "Koloveč",
+ "records": {
+  "iN": "1701–1784",
+  "iO": "1701–1784",
+  "iZ": "1701–1784"
+ },
+ "places": [
+  "Koloveč",
+  "Srbice",
+  "Poděvousy",
+  "Těšovice",
+  "Strýčkovice",
+  "Háje",
+  "Lštění",
+  "Hradiště",
+  "Kanice"
+ ],
+ "place_codes": {
+  "Koloveč": 68578,
+  "Srbice": 152919,
+  "Poděvousy": 19712,
+  "Těšovice": 152927,
+  "Strýčkovice": 157341,
+  "Háje": 157333,
+  "Lštění": 87858,
+  "Hradiště": 47457,
+  "Kanice": 62995
+ },
+ "district": "Domažlice",
+ "scans": 116,
+ "notes": [
+  "Tři sloupce vedle sebe: oddaní, pokřtění, zemřelí; řazeno podle písmene, uvnitř po letech."
+ ],
+ "points": [
+  {
+   "scan": 110,
+   "letters": "W",
+   "year": 1770,
+   "year_to": 1775,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 111,
+   "letters": "W",
+   "year": 1775,
+   "year_to": 1780,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 112,
+   "letters": "W",
+   "year": 1781,
+   "year_to": 1784,
+   "note": "konec oddílu",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

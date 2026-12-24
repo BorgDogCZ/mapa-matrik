@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mesto-touskov-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/mesto-touskov-03",
+ "signature": "Město Touškov 03",
+ "parish": "Město Touškov",
+ "records": {
+  "N": "1690–1725",
+  "O": "1690–1735",
+  "Z": "1690–1725"
+ },
+ "places": [
+  "Město Touškov",
+  "Čemíny",
+  "Bdeněves",
+  "Kozolupy",
+  "Újezd nade Mží",
+  "Doubrava"
+ ],
+ "place_codes": {
+  "Město Touškov": 93432,
+  "Čemíny": 19437,
+  "Bdeněves": 71978,
+  "Kozolupy": 71986,
+  "Újezd nade Mží": 173801,
+  "Doubrava": 31143
+ },
+ "district": "Plzeň-sever",
+ "order": "chronological",
+ "index": {
+  "volume": "soa-plzen/mesto-touskov-19"
+ },
+ "notes": [
+  "Oddíly: narození od sn. 2, oddaní od sn. 118, zemřelí od sn. 187."
+ ],
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1695,
+   "year_to": 1696,
+   "months": "X–III",
+   "page": "32–33",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1696,
+   "months": "VI–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1699,
+   "year_to": 1700,
+   "months": "XI–III",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

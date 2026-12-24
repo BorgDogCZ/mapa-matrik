@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "taiskirchen-103-01a",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/taiskirchen-im-innkreis/103%252F01a/",
+ "signature": "Taiskirchen im Innkreis – Taufregister 01a, 103/01a",
+ "parish": "Taiskirchen im Innkreis",
+ "records": {
+  "iN": "1581–1879"
+ },
+ "points": [
+  {
+   "scan": 20,
+   "type": "iN",
+   "letters": "A",
+   "year": 1704,
+   "year_to": 1710,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "letters": "B/P",
+   "year": 1596,
+   "year_to": 1601,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "letters": "B/P",
+   "year": 1671,
+   "year_to": 1672,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 96,
+   "type": "iN",
+   "letters": "B/P",
+   "year": 1741,
+   "year_to": 1742,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 98,
+   "type": "iN",
+   "letters": "B/P",
+   "year": 1744,
+   "year_to": 1746,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 99,
+   "type": "iN",
+   "letters": "B/P",
+   "year": 1746,
+   "year_to": 1748,
+   "months": "XI–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 100,
+   "type": "iN",
+   "letters": "B/P",
+   "year": 1748,
+   "year_to": 1750,
+   "months": "VII–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 101,
+   "type": "iN",
+   "letters": "B/P",
+   "year": 1750,
+   "year_to": 1753,
+   "months": "XII–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 112,
+   "type": "iN",
+   "letters": "B/P",
+   "year": 1776,
+   "year_to": 1779,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chudenice-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/chudenice-09",
+ "signature": "Chudenice 09",
+ "parish": "Chudenice",
+ "records": {
+  "N": "1784–1827",
+  "O": "1784–1827",
+  "Z": "1784–1827"
+ },
+ "places": [
+  "Trnčí"
+ ],
+ "place_codes": {
+  "Trnčí": 59536
+ },
+ "district": "Klatovy",
+ "scans": 66,
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1786,
+   "months": "XII–VII",
+   "page": "fol. 1",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "VIII–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "X–XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1790,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "VI–VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1790,
+   "page": "fol. 42",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1793,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1797,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1801,
+   "months": "III–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1803,
+   "months": "III–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1795,
+   "year_to": 1801,
+   "page": "fol. 69",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1803,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1803,
+   "year_to": 1805,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "7811",
+ "url": "https://digi.ceskearchivy.cz/7811",
+ "signature": "Štěkeň 04",
+ "parish": "Štěkeň",
+ "records": {
+  "N": "1771–1790",
+  "O": "1771–1790",
+  "Z": "1771–1790"
+ },
+ "places": [
+  "Brusy",
+  "Čejetice",
+  "Kbelnice",
+  "Přeborovice",
+  "Přešťovice",
+  "Rovná",
+  "Řepice",
+  "Slaník",
+  "Slatina",
+  "Štěkeň",
+  "Vítkov"
+ ],
+ "place_codes": {
+  "Brusy": 13374,
+  "Čejetice": 18953,
+  "Kbelnice": 64629,
+  "Přešťovice": 135267,
+  "Rovná": 142115,
+  "Řepice": 142123,
+  "Slaník": 135275,
+  "Štěkeň": 163295,
+  "Vítkov": 163309
+ },
+ "district": "Strakonice",
+ "order": "mixed",
+ "notes": [
+  "Do roku 1784 celá farnost chronologicky latinsky, od 1784/85 po vsích česky."
+ ],
+ "points": [
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1774,
+   "months": "VIII–X",
+   "page": "fol. 19",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1776,
+   "months": "I–II",
+   "page": "fol. 26",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1776,
+   "months": "III–V",
+   "page": "fol. 27",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1776,
+   "months": "VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1780,
+   "months": "V",
+   "page": "fol. 47",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1782,
+   "page": "fol. 57",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1782,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1785,
+   "place": "Kbelnice",
+   "note": "od roku 1785 po vsích",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1773,
+   "months": "IX–X",
+   "page": "fol. 131",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1771,
+   "year_to": 1772,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1779,
+   "months": "IV–VII",
+   "page": "fol. 218",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1779,
+   "months": "VII–XI",
+   "page": "fol. 219",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1779,
+   "year_to": 1780,
+   "months": "XI–I",
+   "page": "fol. 220",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 187,
+   "type": "Z",
+   "year": 1780,
+   "months": "I–IV",
+   "page": "fol. 221",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1780,
+   "months": "V–X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "XI–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1783,
+   "months": "I",
+   "page": "fol. 228",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "place": "Rovná",
+   "page": "fol. 251",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1788,
+   "place": "Rovná",
+   "page": "fol. 252",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1784,
+   "year_to": 1785,
+   "place": "Štěkeň",
+   "page": "fol. 262",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

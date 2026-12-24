@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "lohnsburg-103-01c",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/lohnsburg/103%252F01c/",
+ "signature": "Lohnsburg – Taufregister 01c, 103/01c",
+ "parish": "Lohnsburg",
+ "records": {
+  "iN": "1750–1833"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "iN",
+   "letters": "B",
+   "year": 1758,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "letters": "B",
+   "year": 1771,
+   "year_to": 1774,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 57,
+   "type": "iN",
+   "letters": "P",
+   "year": 1750,
+   "year_to": 1753,
+   "months": "II–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 58,
+   "type": "iN",
+   "letters": "P",
+   "year": 1753,
+   "year_to": 1756,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 59,
+   "type": "iN",
+   "letters": "P",
+   "year": 1756,
+   "year_to": 1759,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "letters": "P",
+   "year": 1760,
+   "year_to": 1762,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 61,
+   "type": "iN",
+   "letters": "P",
+   "year": 1763,
+   "year_to": 1765,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

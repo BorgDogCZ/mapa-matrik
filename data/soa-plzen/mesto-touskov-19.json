@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "mesto-touskov-19",
+ "url": "https://www.portafontium.eu/register/soap-pn/mesto-touskov-19",
+ "signature": "Město Touškov 19",
+ "parish": "Město Touškov",
+ "records": {
+  "iN": "1655–1755"
+ },
+ "places": [
+  "Město Touškov",
+  "Čemíny",
+  "Bdeněves",
+  "Kozolupy",
+  "Újezd nade Mží",
+  "Doubrava"
+ ],
+ "place_codes": {
+  "Město Touškov": 93432,
+  "Čemíny": 19437,
+  "Bdeněves": 71978,
+  "Kozolupy": 71986,
+  "Újezd nade Mží": 173801,
+  "Doubrava": 31143
+ },
+ "district": "Plzeň-sever",
+ "scans": 113,
+ "notes": [
+  "Řazeno podle vsí, uvnitř abecedně podle rodin; na konci abecední seznam všech příjmení se zkratkou vsi."
+ ],
+ "points": [
+  {
+   "scan": 18,
+   "type": "iN",
+   "place": "Újezd nade Mží",
+   "letters": "S",
+   "page": "24–25",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "place": "Čemíny",
+   "letters": "R–S",
+   "page": "56–57",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 35,
+   "type": "iN",
+   "place": "Čemíny",
+   "letters": "S–T",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "place": "Čemíny",
+   "letters": "W–Z",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 90,
+   "type": "iN",
+   "place": "Město Touškov",
+   "letters": "W",
+   "page": "168",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 100,
+   "type": "iN",
+   "place": "Bdeněves",
+   "letters": "K–L",
+   "page": "188",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 108,
+   "type": "iN",
+   "letters": "F–K",
+   "note": "abecední seznam všech příjmení se zkratkou vsi",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

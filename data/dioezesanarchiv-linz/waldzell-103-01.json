@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "waldzell-103-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/waldzell/103%252F01/",
+ "signature": "Waldzell – Taufregister 01, 103/01 (k doplňkovému svazku)",
+ "parish": "Waldzell",
+ "records": {
+  "iN": "1742–1811"
+ },
+ "points": [
+  {
+   "scan": 45,
+   "type": "iN",
+   "letters": "N",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "letters": "P",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "letters": "S",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

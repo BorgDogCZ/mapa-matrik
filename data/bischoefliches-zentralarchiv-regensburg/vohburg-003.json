@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "archive": "bischoefliches-zentralarchiv-regensburg",
+ "portal": "matricula",
+ "portal_id": "vohburg-003",
+ "url": "https://data.matricula-online.eu/de/deutschland/regensburg/vohburg/Vohburg+003/",
+ "signature": "Vohburg a. d. Donau – Vohburg 003",
+ "parish": "Vohburg a. d. Donau",
+ "records": {
+  "N": "1689–1755"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1689,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1754,
+   "year_to": 1755,
+   "months": "XI–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 283,
+   "type": "iN",
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 296,
+   "type": "iN",
+   "letters": "P",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

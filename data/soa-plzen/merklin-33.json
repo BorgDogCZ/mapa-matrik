@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "merklin-33",
+ "url": "https://www.portafontium.eu/register/soap-pn/merklin-33",
+ "signature": "Merklín 33",
+ "parish": "Merklín",
+ "records": {
+  "iN": "1771–1793"
+ },
+ "places": [
+  "Merklín",
+  "Ptenín",
+  "Kloušov",
+  "Bolkov",
+  "Buková"
+ ],
+ "place_codes": {
+  "Merklín": 93190,
+  "Ptenín": 136603,
+  "Kloušov": 93173,
+  "Bolkov": 141887,
+  "Buková": 93165
+ },
+ "district": "Plzeň-jih",
+ "scans": 25,
+ "notes": [
+  "Odkazuje na strany knihy Merklín 04."
+ ],
+ "points": [
+  {
+   "scan": 23,
+   "type": "iN",
+   "letters": "S–T",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 24,
+   "type": "iN",
+   "letters": "U–W",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

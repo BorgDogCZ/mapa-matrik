@@ -1,0 +1,304 @@
+{
+ "schema": 1,
+ "archive": "familysearch",
+ "portal": "familysearch",
+ "portal_id": "005688258",
+ "url": "https://www.familysearch.org/search/film/005688258",
+ "signature": "FamilySearch DGS 005688258",
+ "parish": "Radomyšl",
+ "records": {
+  "Z": "1839–1866"
+ },
+ "district": "Strakonice",
+ "order": "by_village",
+ "notes": [
+  "Radomyšl sv. 23; originál SOA Třeboň. Snímek = číslo snímku ve filmu FamilySearch."
+ ],
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "place": "Radomyšl",
+   "year": 1839,
+   "year_to": 1840,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "place": "Radomyšl",
+   "year": 1841,
+   "year_to": 1842,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "place": "Radomyšl",
+   "year": 1842,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "place": "Radomyšl",
+   "year": 1844,
+   "months": "IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "place": "Radomyšl",
+   "year": 1847,
+   "months": "II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "place": "Radomyšl",
+   "year": 1848,
+   "months": "IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "place": "Radomyšl",
+   "year": 1850,
+   "months": "III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "place": "Radomyšl",
+   "year": 1851,
+   "year_to": 1852,
+   "months": "XI–XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "place": "Radomyšl",
+   "year": 1860,
+   "months": "XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "place": "Radomyšl",
+   "year": 1866,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "place": "Domanice",
+   "year": 1839,
+   "year_to": 1843,
+   "months": "X–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "place": "Domanice",
+   "year": 1843,
+   "year_to": 1847,
+   "months": "IV–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "place": "Domanice",
+   "year": 1847,
+   "year_to": 1850,
+   "months": "XII–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "place": "Domanice",
+   "year": 1850,
+   "year_to": 1853,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "place": "Domanice",
+   "year": 1853,
+   "year_to": 1855,
+   "months": "VI–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "place": "Jemnice",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "place": "Hubenov",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "place": "Klínovice",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "place": "Krašlovice",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "place": "Láz",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "place": "Leskovice",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "place": "Podolí",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "place": "Rojice",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "place": "Rohozná",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 209,
+   "type": "Z",
+   "place": "Střebohostice",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1839,
+   "year_to": 1841,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 232,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1842,
+   "year_to": 1843,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1843,
+   "year_to": 1847,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1847,
+   "year_to": 1850,
+   "months": "XII–VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "place": "Malá Turná",
+   "year": 1851,
+   "year_to": 1854,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 243,
+   "type": "Z",
+   "place": "Velká Turná",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 247,
+   "type": "Z",
+   "place": "Velká Turná",
+   "year": 1846,
+   "months": "X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "place": "Velká Turná",
+   "year": 1851,
+   "year_to": 1853,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "place": "Osek",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 289,
+   "type": "Z",
+   "place": "Zadní Zborovice",
+   "year": 1839,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

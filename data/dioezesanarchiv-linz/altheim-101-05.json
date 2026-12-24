@@ -1,0 +1,142 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "altheim-101-05",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/altheim/101%252F05/",
+ "signature": "Altheim – Taufbuch 05 (V), 101/05",
+ "parish": "Altheim",
+ "records": {
+  "N": "1738–1764"
+ },
+ "scans": 519,
+ "points": [
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1747,
+   "months": "VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1749,
+   "months": "II–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1749,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "place": "Altheim",
+   "year": 1749,
+   "months": "VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "place": "Altheim",
+   "year": 1750,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "place": "Altheim",
+   "year": 1750,
+   "months": "III–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "place": "Altheim",
+   "year": 1752,
+   "months": "IV–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "place": "Altheim",
+   "year": 1752,
+   "months": "VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 340,
+   "type": "N",
+   "place": "Altheim",
+   "year": 1762,
+   "months": "III–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 376,
+   "type": "N",
+   "place": "Polling",
+   "year": 1749,
+   "months": "VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 378,
+   "type": "N",
+   "place": "Polling",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "XII–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 384,
+   "type": "N",
+   "place": "Polling",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 390,
+   "type": "N",
+   "place": "Polling",
+   "year": 1751,
+   "year_to": 1752,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 440,
+   "type": "N",
+   "place": "Polling",
+   "year": 1759,
+   "year_to": 1760,
+   "months": "XII–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 490,
+   "type": "N",
+   "year": 1755,
+   "year_to": 1756,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}

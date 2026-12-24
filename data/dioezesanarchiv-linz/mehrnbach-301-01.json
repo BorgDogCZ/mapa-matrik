@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "mehrnbach-301-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/mehrnbach/301%252F01/",
+ "signature": "Mehrnbach – Sterbebuch 01, 301/01",
+ "parish": "Mehrnbach",
+ "records": {
+  "Z": "1700–1750"
+ },
+ "scans": 420,
+ "points": [
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1717,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 395,
+   "type": "Z",
+   "year": 1745,
+   "months": "VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 396,
+   "type": "Z",
+   "year": 1745,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 401,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 406,
+   "type": "Z",
+   "year": 1748,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 411,
+   "type": "Z",
+   "year": 1749,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 415,
+   "type": "Z",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 420,
+   "type": "Z",
+   "year": 1750,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-24"
+  }
+ ]
+}
