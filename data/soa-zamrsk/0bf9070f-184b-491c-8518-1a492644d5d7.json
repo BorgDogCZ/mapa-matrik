@@ -201,6 +201,31 @@
    "by": "matriky-index"
   },
   {
+   "scan": 111,
+   "type": "N",
+   "year": 1730,
+   "months": "X–XII",
+   "page": "106–107",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "XII–III",
+   "page": "107–108",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1731,
+   "months": "III–V",
+   "page": "108–109",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 136,
    "type": "N",
    "year": 1736,
@@ -1076,6 +1101,31 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
- ]
+ ],
+ "places": [
+  "Benecko",
+  "Dolní Štěpanice",
+  "Horní Štěpanice",
+  "Mrklov",
+  "Rychlov",
+  "Sychrov",
+  "Štěpanická Lhota",
+  "Zákoutí",
+  "Žalý"
+ ],
+ "place_codes": {
+  "Benecko": 2135,
+  "Dolní Štěpanice": 2143,
+  "Horní Štěpanice": 2151,
+  "Mrklov": 2160,
+  "Rychlov": 2178,
+  "Štěpanická Lhota": 2186,
+  "Zákoutí": 410811,
+  "Žalý": 410829
+ }
 }

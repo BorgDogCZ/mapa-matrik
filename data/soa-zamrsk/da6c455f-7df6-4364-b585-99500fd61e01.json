@@ -23,12 +23,76 @@
    "year": 1739,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1741,
+   "months": "V–VII",
+   "page": "246–247",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
- ]
+ ],
+ "places": [
+  "Bradlecká Lhota",
+  "Březka",
+  "Cidlina",
+  "Doubravice",
+  "Kyje",
+  "Podůlší",
+  "Těšín",
+  "Újezdec",
+  "Zámezí",
+  "Železnice",
+  "Milíčeves",
+  "Nemyčeves",
+  "Vitiněves",
+  "Butoves",
+  "Hubálov",
+  "Popovice",
+  "Tuř",
+  "Jičín",
+  "Dílce",
+  "Kacákova Lhota",
+  "Kbelnice",
+  "Moravčice",
+  "Robousy",
+  "Studeňany",
+  "Zebín"
+ ],
+ "place_codes": {
+  "Bradlecká Lhota": 8991,
+  "Březka": 17698,
+  "Cidlina": 17701,
+  "Doubravice": 17710,
+  "Kyje": 78409,
+  "Podůlší": 410284,
+  "Těšín": 151696,
+  "Újezdec": 161861,
+  "Zámezí": 17728,
+  "Železnice": 196126,
+  "Milíčeves": 149845,
+  "Nemyčeves": 103276,
+  "Vitiněves": 182915,
+  "Butoves": 171760,
+  "Hubálov": 171778,
+  "Popovice": 125831,
+  "Tuř": 171794,
+  "Dílce": 124532,
+  "Kacákova Lhota": 171786,
+  "Kbelnice": 124575,
+  "Moravčice": 140210,
+  "Robousy": 140228,
+  "Studeňany": 137839
+ }
 }

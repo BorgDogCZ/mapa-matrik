@@ -12,11 +12,71 @@
  },
  "points": [
   {
+   "scan": 62,
+   "type": "N",
+   "year": 1752,
+   "year_to": 1754,
+   "months": "IV–IX",
+   "page": "107–108",
+   "place": "Podůlší",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1751,
+   "year_to": 1752,
+   "months": "IX–IV",
+   "page": "120",
+   "place": "Dolní Zámezí",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1752,
+   "year_to": 1754,
+   "months": "VI–VI",
+   "page": "121–122",
+   "place": "Dolní Zámezí",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1754,
+   "year_to": 1757,
+   "months": "VI–II",
+   "page": "123–124",
+   "place": "Dolní Zámezí",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 72,
    "type": "N",
    "year": 1758,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1759,
+   "year_to": 1762,
+   "months": "XI–IX",
+   "page": "127–128",
+   "place": "Dolní Zámezí",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1751,
+   "year_to": 1754,
+   "months": "XI–VI",
+   "page": "136",
+   "place": "Horní Zámezí",
+   "by": "HonzinaThor"
   },
   {
    "scan": 79,
@@ -26,17 +86,125 @@
    "by": "matriky-index"
   },
   {
+   "scan": 80,
+   "type": "N",
+   "year": 1761,
+   "year_to": 1766,
+   "months": "II–II",
+   "page": "139–140",
+   "place": "Horní Zámezí",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1751,
+   "year_to": 1752,
+   "months": "V–VII",
+   "page": "182–183",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1752,
+   "year_to": 1753,
+   "months": "VI–II",
+   "page": "184–185",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1753,
+   "year_to": 1754,
+   "months": "II–II",
+   "page": "186–187",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1754,
+   "year_to": 1755,
+   "months": "II–II",
+   "page": "188–189",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1755,
+   "months": "II–X",
+   "page": "190–191",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1755,
+   "year_to": 1756,
+   "months": "X–IX",
+   "page": "192–193",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1756,
+   "year_to": 1757,
+   "months": "X–I",
+   "page": "194–195",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 113,
    "type": "O",
    "year": 1757,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1760,
+   "months": "I–VII",
+   "page": "206–207",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
- ]
+ ],
+ "places": [
+  "Železnice",
+  "Bradlecká Lhota",
+  "Kyje",
+  "Podůlší",
+  "Dolní Zámezí",
+  "Horní Zámezí",
+  "Březka",
+  "Cidlina",
+  "Těšín",
+  "Újezdec",
+  "Doubravice",
+  "Pekloves"
+ ],
+ "place_codes": {
+  "Železnice": 196126,
+  "Kyje": 78409,
+  "Podůlší": 410284,
+  "Březka": 17698,
+  "Cidlina": 17701,
+  "Těšín": 151696,
+  "Doubravice": 17710,
+  "Pekloves": 410314
+ }
 }

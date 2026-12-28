@@ -27,6 +27,16 @@
    "by": "matriky-index"
   },
   {
+   "scan": 8,
+   "type": "O",
+   "year": 1809,
+   "year_to": 1811,
+   "months": "II–V",
+   "page": "10–11",
+   "place": "Chlistov",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 13,
    "type": "N",
    "year": 1798,
@@ -59,6 +69,22 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-28"
   }
- ]
+ ],
+ "places": [
+  "Chlistov",
+  "Křištín",
+  "Srbice",
+  "Tržek"
+ ],
+ "place_codes": {
+  "Chlistov": 51322,
+  "Křištín": 157597,
+  "Srbice": 98108,
+  "Tržek": 124249
+ }
 }
