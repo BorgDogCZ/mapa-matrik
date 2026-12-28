@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "friedburg-lengau-101-05",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/friedburg-lengau/101%252F05/",
+ "signature": "Friedburg-Lengau – 101/05",
+ "parish": "Friedburg-Lengau",
+ "records": {
+  "N": "1740–1784"
+ },
+ "scans": 409,
+ "points": [
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1748,
+   "months": "V–VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1749,
+   "months": "VI–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1750,
+   "months": "VII–VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1751,
+   "months": "VII–VIII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}

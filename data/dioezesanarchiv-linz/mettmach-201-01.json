@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "mettmach-201-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/mettmach/201%252F01/",
+ "signature": "Mettmach – Trauungsbuch 01 (1), 201/01",
+ "parish": "Mettmach",
+ "records": {
+  "O": "1734–1784"
+ },
+ "scans": 171,
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1744,
+   "months": "VIII–X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1761,
+   "months": "VI–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1762,
+   "months": "V–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "VIII–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 149,
+   "type": "iO",
+   "letters": "B",
+   "year": 1734,
+   "year_to": 1782,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 161,
+   "type": "iO",
+   "letters": "P",
+   "year": 1736,
+   "year_to": 1760,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 162,
+   "type": "iO",
+   "letters": "P–R",
+   "year": 1760,
+   "note": "P 1760–1770, dál R",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 165,
+   "type": "iO",
+   "letters": "S",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 169,
+   "type": "iO",
+   "letters": "Z",
+   "note": "pod Z i P 1772–1783",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}

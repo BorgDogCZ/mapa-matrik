@@ -83,6 +83,53 @@
    "by": "matriky-index"
   },
   {
+   "scan": 86,
+   "type": "N",
+   "place": "Sušice",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "IV–III",
+   "page": "164",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "place": "Dolní Předměstí",
+   "year": 1784,
+   "months": "I–X",
+   "page": "190",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "place": "Dolní Předměstí",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "X–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "place": "Dolní Předměstí",
+   "year": 1785,
+   "months": "V–XII",
+   "page": "194",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "place": "Nuželice",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "VI–XII",
+   "page": "212",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 134,
    "type": "O",
    "year": 1758,
@@ -116,12 +163,50 @@
    "year": 1776,
    "months": "VII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "place": "Sušice",
+   "year": 1778,
+   "year_to": 1780,
+   "months": "V–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "place": "Dolní Předměstí",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "VIII–VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "place": "Dolní Předměstí",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "VIII–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "place": "Chmelná",
+   "year": 1772,
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
   }
  ],
  "notes": [

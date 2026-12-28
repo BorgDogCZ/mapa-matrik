@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "aurolzmuenster-103-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/aurolzmuenster/103%252F01/",
+ "signature": "Aurolzmünster – Taufregister 01 (I), 103/01",
+ "parish": "Aurolzmünster",
+ "records": {
+  "iN": "1758–1849"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "iN",
+   "letters": "B",
+   "year": 1758,
+   "note": "do asi 1778",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 7,
+   "type": "iN",
+   "letters": "B",
+   "year": 1779,
+   "year_to": 1805,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "letters": "B",
+   "year": 1839,
+   "year_to": 1849,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 74,
+   "type": "iN",
+   "letters": "P",
+   "year": 1758,
+   "year_to": 1767,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 75,
+   "type": "iN",
+   "letters": "P",
+   "year": 1768,
+   "year_to": 1777,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 80,
+   "type": "iN",
+   "letters": "P",
+   "note": "asi 1827–1849",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}

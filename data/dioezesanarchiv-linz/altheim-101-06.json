@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "altheim-101-06",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/altheim/101%252F06/",
+ "signature": "Altheim – Taufbuch 06 (VI), 101/06",
+ "parish": "Altheim",
+ "records": {
+  "N": "1765–1784"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1765,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1765,
+   "months": "IV–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1766,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1766,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1767,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1767,
+   "months": "IV–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1768,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1776,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "hohenzell-101-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/hohenzell/101%252F01/",
+ "signature": "Hohenzell – Taufbuch 01 (I), 101/01",
+ "parish": "Hohenzell",
+ "records": {
+  "N": "1725–1768"
+ },
+ "points": [
+  {
+   "scan": 484,
+   "type": "N",
+   "year": 1768,
+   "months": "I",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}

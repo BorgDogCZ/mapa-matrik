@@ -32,6 +32,143 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 39,
+   "type": "O",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "X–XI",
+   "page": "170–171",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1730,
+   "months": "II–X",
+   "page": "172–173",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "X–I",
+   "page": "174–175",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "IX–VII",
+   "page": "176–177",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "VII–X",
+   "page": "178–179",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "XI–III",
+   "page": "180–181",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1734,
+   "months": "III–X",
+   "page": "182–183",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "XI–V",
+   "page": "184–185",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1735,
+   "months": "VII–X",
+   "page": "186–187",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "XI–X",
+   "page": "188–189",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1736,
+   "months": "X–XI",
+   "page": "190–191",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "XI–II",
+   "page": "192–193",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1737,
+   "months": "II–X",
+   "page": "194–195",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "XI–II",
+   "page": "196–197",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1738,
+   "months": "V–X",
+   "page": "198–199",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1738,
+   "months": "X–XI",
+   "page": "200–201",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 55,
    "type": "O",
    "year": 1739,
@@ -293,6 +430,10 @@
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
   }
  ]
 }

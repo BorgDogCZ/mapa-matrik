@@ -73,12 +73,41 @@
    "year": 1758,
    "year_to": 1760,
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 165,
+   "type": "iN",
+   "letters": "P",
+   "year": 1763,
+   "year_to": 1765,
+   "months": "III–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 166,
+   "type": "iN",
+   "letters": "P",
+   "year": 1765,
+   "year_to": 1767,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 167,
+   "type": "iN",
+   "letters": "P",
+   "year": 1767,
+   "year_to": 1768,
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
   }
  ]
 }

@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "gurten-301-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/gurten/301%252F01/",
+ "signature": "Gurten – Sterbebuch 01 (I), 301/01",
+ "parish": "Gurten",
+ "records": {
+  "Z": "1743–1761"
+ },
+ "points": [
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1746,
+   "months": "V–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "months": "XI–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1747,
+   "months": "III–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1748,
+   "months": "II–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1748,
+   "year_to": 1749,
+   "months": "IX–I",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}
