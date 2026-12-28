@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "palting-101-02",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/palting/101%252F02/",
+ "signature": "Palting – Taufbuch 02 (2), 101/02",
+ "parish": "Palting",
+ "records": {
+  "N": "1721–1776"
+ },
+ "scans": 356,
+ "points": [
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1749,
+   "months": "I–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1750,
+   "months": "XI–XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1751,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1752,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1753,
+   "months": "I",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}

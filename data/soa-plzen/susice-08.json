@@ -46,6 +46,24 @@
    "by": "matriky-index"
   },
   {
+   "scan": 150,
+   "type": "Z",
+   "place": "Sušice",
+   "year": 1857,
+   "months": "V–VII",
+   "page": "148",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "place": "Dolní Předměstí",
+   "year": 1797,
+   "year_to": 1798,
+   "page": "244",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 264,
    "type": "Z",
    "year": 1811,
@@ -85,6 +103,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-11"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
   }
  ],
  "notes": [

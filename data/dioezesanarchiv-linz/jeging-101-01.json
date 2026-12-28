@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "jeging-101-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/jeging/101%252F01/",
+ "signature": "Jeging – Taufbuch 01 (1), 101/01",
+ "parish": "Jeging",
+ "records": {
+  "N": "1677–1784"
+ },
+ "scans": 457,
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1690,
+   "months": "IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1700,
+   "months": "IX–X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 340,
+   "type": "N",
+   "year": 1742,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 362,
+   "type": "N",
+   "year": 1748,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 366,
+   "type": "N",
+   "year": 1748,
+   "year_to": 1749,
+   "months": "XII–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 369,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 371,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "VIII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 374,
+   "type": "N",
+   "year": 1751,
+   "year_to": 1752,
+   "months": "IX–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 376,
+   "type": "N",
+   "year": 1752,
+   "months": "X–XII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}

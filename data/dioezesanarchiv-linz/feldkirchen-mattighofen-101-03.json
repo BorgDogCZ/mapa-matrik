@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "feldkirchen-mattighofen-101-03",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/feldkirchen-bei-mattighofen/101%252F03/",
+ "signature": "Feldkirchen bei Mattighofen – Taufbuch 03 (V), 101/03",
+ "parish": "Feldkirchen bei Mattighofen",
+ "records": {
+  "N": "1730–1785"
+ },
+ "scans": 323,
+ "points": [
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1745,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1748,
+   "months": "IV–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1749,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1749,
+   "months": "VIII–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1750,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1750,
+   "months": "VI–VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "XII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1751,
+   "months": "VII–VIII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}

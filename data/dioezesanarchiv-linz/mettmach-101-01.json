@@ -11,6 +11,20 @@
  },
  "points": [
   {
+   "scan": 108,
+   "type": "N",
+   "year": 1748,
+   "months": "VII–VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1749,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 115,
    "type": "N",
    "year": 1749,
@@ -58,12 +72,114 @@
    "year": 1750,
    "months": "VIII–IX",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1750,
+   "months": "IX–X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1751,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1751,
+   "months": "V–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1751,
+   "months": "X–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1752,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1753,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1762,
+   "months": "III–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1762,
+   "months": "VIII–X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1763,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1764,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1765,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 239,
+   "type": "N",
+   "year": 1766,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1767,
+   "months": "I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1767,
+   "months": "XII",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
   }
  ]
 }

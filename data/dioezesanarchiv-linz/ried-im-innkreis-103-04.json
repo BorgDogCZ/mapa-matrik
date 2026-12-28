@@ -106,12 +106,52 @@
    "year_to": 1754,
    "months": "X–V",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 131,
+   "type": "iN",
+   "letters": "P",
+   "year": 1762,
+   "year_to": 1764,
+   "months": "II–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 132,
+   "type": "iN",
+   "letters": "P",
+   "year": 1764,
+   "year_to": 1766,
+   "months": "IV–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 133,
+   "type": "iN",
+   "letters": "P",
+   "year": 1766,
+   "year_to": 1768,
+   "months": "III–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 134,
+   "type": "iN",
+   "letters": "P",
+   "year": 1768,
+   "year_to": 1771,
+   "months": "XII–III",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
   }
  ]
 }

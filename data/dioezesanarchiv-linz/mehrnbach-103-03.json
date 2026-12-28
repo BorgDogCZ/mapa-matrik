@@ -62,6 +62,42 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 104,
+   "type": "iN",
+   "letters": "P",
+   "year": 1768,
+   "year_to": 1771,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 105,
+   "type": "iN",
+   "letters": "P",
+   "year": 1765,
+   "year_to": 1768,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 106,
+   "type": "iN",
+   "letters": "P",
+   "year": 1763,
+   "year_to": 1765,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 107,
+   "type": "iN",
+   "letters": "P",
+   "year": 1761,
+   "year_to": 1763,
+   "note": "rejstřík jde od novějších let ke starším",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 110,
    "type": "iN",
    "letters": "P",
@@ -102,6 +138,10 @@
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
   }
  ]
 }

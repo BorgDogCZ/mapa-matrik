@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "mattighofen-101-07",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/mattighofen/101%252F07/",
+ "signature": "Mattighofen – 101/07",
+ "parish": "Mattighofen",
+ "records": {
+  "N": "1744–1757"
+ },
+ "scans": 293,
+ "points": [
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1749,
+   "months": "III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1749,
+   "months": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1749,
+   "months": "VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1750,
+   "months": "III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1750,
+   "months": "VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1751,
+   "months": "II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1751,
+   "months": "VIII",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}

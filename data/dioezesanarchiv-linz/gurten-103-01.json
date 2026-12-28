@@ -57,12 +57,32 @@
    "year": 1755,
    "year_to": 1760,
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 76,
+   "type": "iN",
+   "letters": "P",
+   "year": 1760,
+   "year_to": 1767,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 77,
+   "type": "iN",
+   "letters": "P",
+   "year": 1767,
+   "year_to": 1772,
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
   }
  ]
 }

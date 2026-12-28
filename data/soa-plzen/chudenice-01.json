@@ -42,11 +42,487 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 121,
+   "type": "N",
+   "year": 1730,
+   "months": "I–VII",
+   "page": "236–237",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1730,
+   "months": "VII–X",
+   "page": "238–239",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "X–II",
+   "page": "240–241",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1731,
+   "months": "II–V",
+   "page": "242–243",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1731,
+   "months": "VI–IX",
+   "page": "244–245",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "X–III",
+   "page": "246–247",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1732,
+   "months": "III–V",
+   "page": "248–249",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1732,
+   "months": "V–VIII",
+   "page": "250–251",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1732,
+   "months": "IX–XI",
+   "page": "252–253",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 130,
    "type": "N",
    "year": 1732,
    "year_to": 1733,
    "months": "XI–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1733,
+   "months": "II–IV",
+   "page": "256–257",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1733,
+   "months": "IV–VI",
+   "page": "258–259",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1733,
+   "months": "VI–X",
+   "page": "260–261",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1733,
+   "months": "X–XII",
+   "page": "262–263",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "XII–I",
+   "page": "264–265",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1734,
+   "months": "II–IV",
+   "page": "266–267",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1734,
+   "months": "V–VII",
+   "page": "268–269",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1734,
+   "months": "VII–IX",
+   "page": "270–271",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1734,
+   "months": "IX–XI",
+   "page": "272–273",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "XI–I",
+   "page": "274–275",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1735,
+   "months": "II–III",
+   "page": "276–277",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1735,
+   "months": "IV–VI",
+   "page": "278–279",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1735,
+   "months": "VI–IX",
+   "page": "280–281",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "IX–I",
+   "page": "282–283",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1736,
+   "months": "I–III",
+   "page": "284–285",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1736,
+   "months": "III–IV",
+   "page": "286–287",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1736,
+   "months": "V–VII",
+   "page": "288–289",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1736,
+   "months": "VII–X",
+   "page": "290–291",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1736,
+   "months": "XI–XII",
+   "page": "292–293",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "XII–III",
+   "page": "294–295",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1737,
+   "months": "III–VI",
+   "page": "296–297",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1737,
+   "months": "VI–VIII",
+   "page": "298–299",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1737,
+   "months": "VIII–X",
+   "page": "300–301",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1737,
+   "months": "XI–XII",
+   "page": "302–303",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1738,
+   "months": "I–III",
+   "page": "304–305",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1738,
+   "months": "III–VI",
+   "page": "306–307",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1738,
+   "months": "VII–VIII",
+   "page": "308–309",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1738,
+   "months": "VIII–X",
+   "page": "310–311",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "XI–I",
+   "page": "312–313",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1739,
+   "months": "I–VI",
+   "page": "314–315",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1739,
+   "months": "VI–VII",
+   "page": "316–317",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1739,
+   "months": "VIII–IX",
+   "page": "318–319",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "X–I",
+   "page": "320–321",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1740,
+   "months": "I–VI",
+   "page": "322–323",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1740,
+   "months": "VI–X",
+   "page": "324–325",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "X–III",
+   "page": "326–327",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1741,
+   "months": "III–VII",
+   "page": "328–329",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1741,
+   "months": "VII–IX",
+   "page": "330–331",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1741,
+   "year_to": 1742,
+   "months": "XI–II",
+   "page": "332–333",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1742,
+   "months": "II–V",
+   "page": "334–335",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1742,
+   "months": "V–IX",
+   "page": "336–337",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1742,
+   "months": "IX–XI",
+   "page": "338–339",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1742,
+   "year_to": 1743,
+   "months": "XI–I",
+   "page": "340–341",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1743,
+   "months": "I–III",
+   "page": "342–343",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1743,
+   "months": "III–VII",
+   "page": "344–345",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1743,
+   "months": "VII–XII",
+   "page": "346–347",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "XII–II",
+   "page": "348–349",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1744,
+   "months": "III–V",
+   "page": "350–351",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1744,
+   "months": "VII–IX",
+   "page": "352–353",
    "by": "BorgDogCZ"
   },
   {
@@ -609,6 +1085,10 @@
   {
    "by": "BorgDogCZ",
    "date": "2026-12-24"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
   }
  ]
 }

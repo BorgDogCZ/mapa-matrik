@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "lohnsburg-101-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/lohnsburg/101%252F01/",
+ "signature": "Lohnsburg – Taufbuch 01 (1), 101/01",
+ "parish": "Lohnsburg",
+ "records": {
+  "N": "1750–1785"
+ },
+ "points": [
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1765,
+   "months": "IV–VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1765,
+   "months": "VI–X",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}

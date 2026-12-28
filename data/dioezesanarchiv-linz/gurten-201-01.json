@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "gurten-201-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/gurten/201%252F01/",
+ "signature": "Gurten – Trauungsbuch 01 (I), 201/01",
+ "parish": "Gurten",
+ "records": {
+  "O": "1743–1761"
+ },
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1743,
+   "year_to": 1744,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1747,
+   "months": "VII–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1747,
+   "year_to": 1748,
+   "months": "XI–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1748,
+   "months": "VII–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1748,
+   "months": "X–XI",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2026-12-28"
+  }
+ ]
+}
